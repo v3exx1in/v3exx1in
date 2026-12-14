@@ -1,0 +1,62 @@
+{
+  "current": [
+    {
+      "id": "it-takes-two",
+      "title": "It Takes Two",
+      "art": "it-takes-two",
+      "mark": "IT TAKES TWO",
+      "image": "images/it-takes-two-cover.png"
+    },
+    {
+      "id": "gta-v-legacy",
+      "title": "Grand Theft Auto V Legacy",
+      "art": "gta-v-legacy",
+      "mark": "GRAND THEFT AUTO V",
+      "image": "images/grand-theft-auto-v-cover.png"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "mortal-kombat",
+      "title": "Mortal Kombat",
+      "art": "mortal-kombat",
+      "mark": "MK"
+    },
+    {
+      "id": "mortal-kombat-11",
+      "title": "Mortal Kombat 11",
+      "art": "mortal-kombat-11",
+      "mark": "MK 11"
+    },
+    {
+      "id": "detroit-become-human",
+      "title": "Detroit: Become Human",
+      "art": "detroit",
+      "mark": "DETROIT"
+    },
+    {
+      "id": "grand-theft-auto-v",
+      "title": "Grand Theft Auto V",
+      "art": "gta-v",
+      "mark": "GTA V"
+    },
+    {
+      "id": "red-dead-redemption-2",
+      "title": "Red Dead Redemption 2",
+      "art": "red-dead",
+      "mark": "RED DEAD"
+    },
+    {
+      "id": "fortnite",
+      "title": "Fortnite",
+      "art": "fortnite",
+      "mark": "FORTNITE"
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "art": "minecraft",
+      "mark": "MINECRAFT"
+    }
+  ]
+}
