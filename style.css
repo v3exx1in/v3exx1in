@@ -1,23 +1,23 @@
 :root {
     color-scheme: dark;
     --background: #0b0c0e;
-    --surface: rgba(15, 17, 19, 0.92);
-    --border: #292b2e;
+    --surface: rgba(15, 19, 17, 0.84);
+    --border: #2b3530;
     --text: #e9ecef;
     --muted: #bbc1c5;
     --subtle: #888f94;
-    --accent: #a8d7c5;
-    --handle-accent: #f0d166;
-    --focus: #f0d166;
-    --file-label: #a2a9ad;
+    --accent: #71e6a1;
+    --handle-accent: #62e68f;
+    --focus: #71e6a1;
+    --file-label: #a2b9ac;
     --avatar-border: #414448;
     --button-border: #34373b;
     --button-surface: #151719;
     --button-text: #e0e4e6;
-    --button-hover-border: #625a37;
-    --button-hover-surface: #1e1c15;
-    --art-border: #2d3d3f;
-    --art-surface: #131c1e;
+    --button-hover-border: #43885f;
+    --button-hover-surface: #15231a;
+    --art-border: #304c3b;
+    --art-surface: #131c17;
     --record-border: #40534d;
     --record-center: #8cc9aa;
     --record-inner: #25352e;
@@ -33,35 +33,33 @@
     --card-title: #e4eee8;
     --footer: #80928c;
     --footer-star: #a8c59d;
-    --cursor-glow: rgba(255, 231, 110, 0.24);
-    --cursor-halo: rgba(255, 231, 110, 0.07);
-    --cursor-neon: rgba(255, 231, 110, 0.94);
-    --cursor-dot: #fff8c8;
-    --cursor-dot-border: #ffe15a;
-    --cursor-hover: rgba(255, 231, 110, 0.23);
-    --cta-background: #9bd8bd;
-    --cta-text: #173027;
-    --cta-hover: #b1e6cd;
+    --cursor-glow: rgba(79, 244, 139, 0.3);
+    --cursor-halo: rgba(79, 244, 139, 0.1);
+    --cursor-neon: rgba(91, 255, 153, 0.98);
+    --cursor-dot: #e8ffef;
+    --cursor-dot-border: #55ed91;
+    --cursor-hover: rgba(79, 244, 139, 0.28);
+    --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body[data-theme="light"] {
     color-scheme: light;
     --background: #f1f5f2;
-    --surface: rgba(255, 255, 255, 0.82);
+    --surface: rgba(255, 255, 255, 0.84);
     --border: #d5e0dc;
     --text: #24352e;
     --muted: #475b52;
     --subtle: #6c8077;
-    --accent: #438d6b;
-    --handle-accent: #91720b;
-    --focus: #347b5c;
-    --file-label: #71847c;
+    --accent: #25834e;
+    --handle-accent: #25834e;
+    --focus: #25834e;
+    --file-label: #71847a;
     --avatar-border: #ccd9d2;
     --button-border: #d2ded8;
     --button-surface: rgba(255, 255, 255, 0.76);
     --button-text: #33463d;
-    --button-hover-border: #9db7a9;
-    --button-hover-surface: #e6f0ea;
+    --button-hover-border: #8fbba0;
+    --button-hover-surface: #e4f2e9;
     --art-border: #d0ddd5;
     --art-surface: #e7efea;
     --record-border: #b3c9bc;
@@ -79,18 +77,15 @@ body[data-theme="light"] {
     --card-title: #2d4036;
     --footer: #75877e;
     --footer-star: #669d78;
-    --cursor-glow: rgba(210, 165, 28, 0.22);
-    --cursor-halo: rgba(210, 165, 28, 0.06);
-    --cursor-neon: rgba(183, 135, 8, 0.9);
-    --cursor-dot: #fff7ce;
-    --cursor-dot-border: #9c780d;
-    --cursor-hover: rgba(210, 165, 28, 0.16);
-    --cta-background: #438d6b;
-    --cta-text: #ffffff;
-    --cta-hover: #357b5b;
+    --cursor-glow: rgba(44, 160, 88, 0.24);
+    --cursor-halo: rgba(44, 160, 88, 0.08);
+    --cursor-neon: rgba(37, 131, 78, 0.9);
+    --cursor-dot: #f3fff6;
+    --cursor-dot-border: #25834e;
+    --cursor-hover: rgba(44, 160, 88, 0.18);
     background:
-        radial-gradient(ellipse at 32% 8%, rgba(137, 187, 157, 0.25), transparent 32rem),
-        radial-gradient(ellipse at 85% 70%, rgba(137, 154, 185, 0.15), transparent 34rem),
+        radial-gradient(ellipse at 32% 8%, rgba(111, 190, 139, 0.24), transparent 32rem),
+        radial-gradient(ellipse at 85% 70%, rgba(105, 165, 124, 0.14), transparent 34rem),
         var(--background);
 }
 
@@ -108,8 +103,8 @@ body {
     min-height: 100vh;
     margin: 0;
     background:
-        radial-gradient(ellipse at 32% 8%, rgba(55, 119, 105, 0.1), transparent 32rem),
-        radial-gradient(ellipse at 85% 70%, rgba(67, 83, 106, 0.08), transparent 34rem),
+        radial-gradient(ellipse at 32% 8%, rgba(55, 150, 91, 0.13), transparent 32rem),
+        radial-gradient(ellipse at 85% 70%, rgba(67, 125, 83, 0.1), transparent 34rem),
         var(--background);
     color: var(--text);
     font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
@@ -131,6 +126,11 @@ button:focus-visible {
     width: min(856px, calc(100% - 32px));
     margin: 0 auto;
     padding: 24px 0 28px;
+    transition: filter 160ms ease-out;
+}
+
+.profile-shell.is-scrolling {
+    filter: blur(1.25px);
 }
 
 .about-card,
@@ -140,6 +140,9 @@ button:focus-visible {
     border: 1px solid var(--border);
     border-radius: 17px;
     background: var(--surface);
+    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.035);
+    backdrop-filter: blur(12px);
+    transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms var(--ease-smooth);
 }
 
 .about-card {
@@ -204,6 +207,17 @@ h1 {
 
 h1 .handle {
     color: var(--handle-accent);
+}
+
+.brand-mark {
+    width: 34px;
+    height: 34px;
+    margin-left: 8px;
+    border: 1px solid var(--avatar-border);
+    border-radius: 9px;
+    object-fit: cover;
+    vertical-align: middle;
+    box-shadow: 0 0 20px var(--cursor-halo);
 }
 
 .bio {
@@ -404,39 +418,6 @@ button.profile-link {
     color: var(--accent);
 }
 
-.play-together {
-    display: flex;
-    align-items: flex-start;
-    flex-direction: column;
-}
-
-.detail-description {
-    max-width: 390px;
-    margin: 0;
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.75;
-}
-
-.discord-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 11px;
-    margin-top: auto;
-    padding: 11px 15px;
-    border-radius: 11px;
-    background: var(--cta-background);
-    color: var(--cta-text);
-    font-size: 13px;
-    font-weight: 700;
-    transition: background 160ms ease, transform 160ms ease;
-}
-
-.discord-cta:hover {
-    transform: translateY(-2px);
-    background: var(--cta-hover);
-}
-
 .collection-card {
     min-height: 130px;
     padding: 12px 14px;
@@ -561,54 +542,57 @@ button.profile-link {
 
 @media (max-width: 760px) {
     .profile-shell {
-        width: min(100% - 32px, 620px);
-        padding-top: 16px;
+        width: min(100% - 24px, 620px);
+        padding-top: max(12px, env(safe-area-inset-top));
+        padding-bottom: max(24px, env(safe-area-inset-bottom));
     }
 
     .about-card {
         min-height: 0;
-        padding: 15px 20px 21px;
+        padding: 15px 16px 19px;
     }
 
     .identity {
-        min-height: 112px;
-        gap: 16px;
-        margin-top: 12px;
+        min-height: 96px;
+        gap: 14px;
+        margin-top: 8px;
     }
 
     .avatar {
-        width: 96px;
-        height: 96px;
-        flex-basis: 96px;
+        width: 80px;
+        height: 80px;
+        flex-basis: 80px;
     }
 
     h1 {
-        font-size: clamp(25px, 5vw, 34px);
+        font-size: clamp(24px, 5vw, 32px);
     }
 
     .bio {
-        margin-top: 8px;
+        margin-top: 6px;
         font-size: 14px;
+        line-height: 1.6;
     }
 
     .profile-links {
-        gap: 8px;
+        gap: 7px;
     }
 
     .profile-link {
-        min-height: 42px;
-        padding-inline: 12px;
+        min-height: 44px;
+        padding-inline: 10px;
         font-size: 13px;
     }
 
     .collection-grid {
         grid-template-columns: 1fr;
-        gap: 14px;
-        margin-top: 14px;
+        gap: 10px;
+        margin-top: 10px;
     }
 
     .status-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
     }
 
     .status-card:last-child {
@@ -617,103 +601,203 @@ button.profile-link {
 
     .details-grid {
         grid-template-columns: 1fr;
-        gap: 14px;
+        gap: 11px;
+        margin-top: 11px;
     }
 
     .collection-card {
-        min-height: 140px;
-        padding: 14px 16px;
+        min-height: 0;
+        padding: 14px;
     }
 
     .detail-card {
         min-height: 0;
-        padding: 20px;
-    }
-
-    .play-together {
-        min-height: 230px;
+        padding: 18px;
     }
 }
 
 @media (max-width: 440px) {
     .profile-shell {
-        width: calc(100% - 24px);
+        width: calc(100% - 20px);
     }
 
     .about-card {
-        padding-inline: 16px;
+        padding: 14px 13px 17px;
+        border-radius: 16px;
     }
 
     .identity {
-        align-items: flex-start;
-        gap: 13px;
-        padding-top: 8px;
+        min-height: 76px;
+        align-items: center;
+        gap: 11px;
+        margin-top: 6px;
     }
 
     .avatar {
-        width: 72px;
-        height: 72px;
-        flex-basis: 72px;
+        width: 68px;
+        height: 68px;
+        flex-basis: 68px;
     }
 
     h1 {
-        padding-top: 10px;
-        font-size: clamp(23px, 6vw, 28px);
+        font-size: clamp(22px, 6vw, 27px);
     }
 
     .bio {
-        font-size: 13px;
+        margin: 4px 0 12px;
+        font-size: 14px;
+    }
+
+    .profile-links {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
     }
 
     .profile-link {
-        gap: 7px;
-        padding-inline: 10px;
+        min-width: 0;
+        min-height: 46px;
+        justify-content: center;
+        gap: 4px;
+        padding-inline: 4px;
         font-size: 12px;
+        white-space: nowrap;
     }
 
     .profile-link svg {
+        width: 15px;
+        height: 15px;
+        flex: 0 0 15px;
+    }
+
+    .action-symbol {
         width: 16px;
-        height: 16px;
+        font-size: 17px;
     }
 
     .collection-card {
-        padding: 18px 16px;
+        padding: 14px;
+        border-radius: 15px;
     }
 
-    .scroll-cue {
-        margin: clamp(120px, 18vh, 180px) auto 48px;
-    }
-
-    .status-grid {
-        grid-template-columns: 1fr;
-        gap: 10px;
-    }
-
-    .status-card:last-child {
-        grid-column: auto;
-    }
-
-    .status-card {
-        min-height: 118px;
-    }
-
-    .status-value {
-        font-size: 21px;
-    }
-
-    .detail-card {
-        padding: 18px 16px;
+    .card-content {
+        gap: 11px;
+        margin-top: 10px;
     }
 
     .artwork {
-        width: 84px;
+        width: 62px;
+        height: 62px;
+        flex-basis: 62px;
+    }
+
+    .card-title {
+        font-size: 14px;
+    }
+
+    .card-caption {
+        font-size: 11px;
+    }
+
+    .scroll-cue {
+        min-height: 44px;
+        margin: clamp(64px, 12vh, 104px) auto 30px;
+    }
+
+    .status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .status-card:first-child {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .weather-card {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-height: 0;
+    }
+
+    .status-card:last-child {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .status-card {
+        min-height: 108px;
+        padding: 11px 10px;
+    }
+
+    .status-value {
+        margin-top: 10px;
+        font-size: 19px;
+    }
+
+    .status-caption {
+        flex-wrap: wrap;
+        gap: 4px;
+        font-size: 11px;
+    }
+
+    .detail-card {
+        padding: 16px 13px;
+        border-radius: 16px;
+    }
+
+    .detail-card h2 {
+        margin-top: 12px;
+        font-size: 17px;
+    }
+
+    .current-game-card {
+        gap: 9px;
+        padding: 8px;
+    }
+
+    .current-game-card .game-art {
+        width: 68px;
         height: 84px;
-        flex-basis: 84px;
+        flex-basis: 68px;
+    }
+
+    .current-game-title {
+        font-size: 14px;
+    }
+
+    .favorites-grid {
+        gap: 9px;
+    }
+
+    .favorite-game-card {
+        padding: 6px;
+        border-radius: 12px;
+    }
+
+    .favorite-game-card .game-art {
+        aspect-ratio: 0.82;
+    }
+
+    .favorite-game-title {
+        min-height: 38px;
+        font-size: 11px;
+    }
+
+    .game-storage-note {
+        font-size: 10px;
+    }
+
+    .page-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 6px;
+        padding: 18px 3px 0;
     }
 
     .record {
-        width: 62px;
-        height: 62px;
+        width: 50px;
+        height: 50px;
     }
 }
 
@@ -749,6 +833,24 @@ button.profile-link {
     opacity: 0;
     transition: opacity 220ms ease, transform 110ms ease-out;
     will-change: transform;
+}
+
+.pointer-streak {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 48px;
+    height: 8px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, transparent, var(--cursor-halo), var(--cursor-neon));
+    filter: blur(4px);
+    opacity: 0;
+    transition: opacity 65ms ease-out, transform 100ms ease-out;
+    will-change: transform;
+}
+
+.pointer-effects.is-active .pointer-streak.is-moving {
+    opacity: 0.9;
 }
 
 .pointer-glow.is-active {
@@ -945,34 +1047,46 @@ button.profile-link {
 .favorites-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
+    gap: 11px;
 }
 
 .favorite-game-card {
     min-width: 0;
+    padding: 7px;
+    border: 1px solid var(--button-border);
+    border-radius: 14px;
+    background: var(--button-surface);
+    transition:
+        transform 420ms var(--ease-smooth),
+        border-color 320ms ease,
+        box-shadow 420ms ease,
+        background-color 320ms ease;
 }
 
 .favorite-game-card .game-art {
     width: 100%;
-    aspect-ratio: 0.86;
-    border-radius: 12px;
+    aspect-ratio: 0.76;
+    border-radius: 10px;
 }
 
 .favorite-game-title {
-    margin: 7px 0 0;
+    min-height: 34px;
+    display: flex;
+    align-items: center;
+    margin: 2px 2px 0;
     color: var(--card-title);
     font-size: 12px;
     font-weight: 650;
-    line-height: 1.4;
+    line-height: 1.35;
 }
 
 .game-art--it-takes-two {
-    background: linear-gradient(145deg, #d39b75, #8198a6 52%, #354e4a);
+    background: linear-gradient(145deg, #78c493, #4a7562 52%, #263c32);
 }
 
 .game-art--gta-v-legacy,
 .game-art--gta-v {
-    background: linear-gradient(145deg, #e4bb63, #628c6e 52%, #333e3d);
+    background: linear-gradient(145deg, #9fbf72, #56815b 52%, #293a30);
 }
 
 .game-art--mortal-kombat {
@@ -1008,6 +1122,46 @@ button.profile-link {
         z-index: 2;
         transform: scale(1.02);
         box-shadow: 0 18px 48px rgba(0, 0, 0, 0.18);
+    }
+
+    .collection-card:hover,
+    .status-card:hover,
+    .detail-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--button-hover-border);
+        box-shadow: 0 18px 40px rgba(30, 170, 87, 0.12);
+    }
+
+    .favorite-game-card:hover {
+        transform: translateY(-6px) scale(1.035);
+        border-color: var(--accent);
+        background: var(--surface);
+        box-shadow: 0 16px 34px rgba(30, 170, 87, 0.16);
+    }
+
+    .favorite-game-card:hover .game-art {
+        transform: scale(1.015);
+    }
+
+    .favorite-game-card .game-art {
+        transition: transform 520ms var(--ease-smooth), filter 520ms ease;
+    }
+
+    .current-game-card,
+    .detail-item,
+    .project-item {
+        transition:
+            transform 360ms var(--ease-smooth),
+            border-color 300ms ease,
+            box-shadow 360ms ease;
+    }
+
+    .current-game-card:hover,
+    .detail-item:hover,
+    .project-item:hover {
+        transform: translateY(-3px);
+        border-color: var(--button-hover-border);
+        box-shadow: 0 12px 26px rgba(30, 170, 87, 0.1);
     }
 }
 
@@ -1262,18 +1416,20 @@ button.profile-link {
 
 .reveal-on-scroll {
     opacity: 0;
-    filter: blur(9px);
-    transform: translateY(34px);
+    filter: blur(18px);
+    transform: translate3d(0, 56px, 0) scale(0.985);
+    will-change: opacity, filter, transform;
     transition:
-        opacity 680ms ease var(--reveal-delay, 0ms),
-        filter 680ms ease var(--reveal-delay, 0ms),
-        transform 680ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms);
+        opacity 880ms ease var(--reveal-delay, 0ms),
+        filter 880ms ease var(--reveal-delay, 0ms),
+        transform 880ms var(--ease-smooth) var(--reveal-delay, 0ms);
 }
 
 .reveal-on-scroll.is-visible {
     opacity: 1;
     filter: blur(0);
-    transform: translateY(0);
+    transform: translate3d(0, 0, 0) scale(1);
+    will-change: auto;
 }
 
 @media (max-width: 760px) {
@@ -1314,5 +1470,42 @@ button.profile-link {
         filter: none;
         transform: none;
         transition: none;
+    }
+}
+
+@media (max-width: 440px) {
+    .game-selector {
+        width: 100%;
+        min-height: 44px;
+        margin-top: 7px;
+        font-size: 16px;
+    }
+
+    .spotify-button {
+        min-height: 44px;
+        padding-inline: 11px;
+        font-size: 12px;
+    }
+
+    .spotify-panel-actions {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .spotify-panel-actions .spotify-button {
+        width: 100%;
+    }
+
+    .spotify-client-form input {
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .spotify-settings summary {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
     }
 }

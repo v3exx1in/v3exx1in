@@ -2,11 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#0b0c0e">
     <meta name="description" content="Hi, I'm a player from Ukraine. I like to play with someone tho)">
-    <title>v3exx1in — my corner))</title>
-    <link rel="stylesheet" href="style.css">
+    <title>v3exx1in — my corner lll</title>
+    <link rel="icon" type="image/png" sizes="40x40" href="./favicon.png?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body data-theme="dark">
     <main class="profile-shell">
@@ -21,7 +22,7 @@
 
             <div class="identity">
                 <img class="avatar" src="images/profile-picture.jpg" alt="Profile picture of v3exx1in" width="132" height="132">
-                <h1 id="about-title"><span data-i18n="greeting">Hey, I'm</span> <span class="handle">v3exx1in</span></h1>
+                <h1 id="about-title"><span data-i18n="greeting">Hey, I'm</span> <span class="handle">v3exx1in</span><img class="brand-mark" src="./favicon.png?v=3" alt="" width="34" height="34"></h1>
             </div>
 
             <p class="bio" data-i18n="bio">Hi, I'm a player from Ukraine. I like to play with someone tho)</p>
@@ -241,22 +242,6 @@
                     </div>
                 </section>
 
-                <section class="detail-card play-together" aria-labelledby="play-together-title">
-                    <div class="file-label">
-                        <svg aria-hidden="true" viewBox="0 0 20 20">
-                            <path d="M6.3 7h7.4a3 3 0 0 1 2.8 2l1.1 3.4a1.8 1.8 0 0 1-2.9 1.9l-2-1.7H7.3l-2 1.7a1.8 1.8 0 0 1-2.9-1.9L3.5 9a3 3 0 0 1 2.8-2Z"></path>
-                            <path d="M6.5 9.5v3M5 11h3M13.5 10h.01M15.5 12h.01"></path>
-                        </svg>
-                        <span>play-together.md</span>
-                    </div>
-                    <h2 id="play-together-title" data-i18n="playTogetherHeading">Let's play together</h2>
-                    <p class="detail-description" data-i18n="playTogetherCaption">I like playing with someone. Send me a message and let's find a game.</p>
-                    <a class="discord-cta" href="https://discord.com/users/922854598086107178" target="_blank" rel="noopener noreferrer">
-                        <span data-i18n="discordCta">Find me on Discord</span>
-                        <span aria-hidden="true">↗</span>
-                    </a>
-                </section>
-
                 <section class="detail-card projects-card" id="projects" aria-labelledby="projects-title">
                     <div class="file-label">
                         <svg aria-hidden="true" viewBox="0 0 20 20">
@@ -349,9 +334,6 @@
                     musicInterestCaption: "Songs for every kind of mood.",
                     videosInterest: "Videos",
                     videosCaption: "Something fun to watch.",
-                    playTogetherHeading: "Let's play together",
-                    playTogetherCaption: "I like playing with someone. Send me a message and let's find a game.",
-                    discordCta: "Find me on Discord",
                     projectsHeading: "Projects",
                     projectWebsiteTitle: "Personal website",
                     projectWebsiteDescription: "A small home for my profile, games, and listening activity.",
@@ -419,9 +401,6 @@
                     musicInterestCaption: "Песни под любое настроение.",
                     videosInterest: "Видео",
                     videosCaption: "Что-нибудь интересное посмотреть.",
-                    playTogetherHeading: "Сыграем вместе?",
-                    playTogetherCaption: "Мне нравится играть не одному. Напиши мне — выберем игру.",
-                    discordCta: "Найти меня в Discord",
                     projectsHeading: "Проекты",
                     projectWebsiteTitle: "Личный сайт",
                     projectWebsiteDescription: "Небольшая страница с профилем, играми и музыкой.",
@@ -712,21 +691,27 @@
 
             targets.forEach((target, index) => {
                 target.classList.add("reveal-on-scroll");
-                target.style.setProperty("--reveal-delay", `${Math.min(index * 70, 280)}ms`);
+                target.style.setProperty("--reveal-delay", `${Math.min(index * 100, 500)}ms`);
                 observer.observe(target);
             });
         })();
     </script>
     <div class="pointer-effects" aria-hidden="true">
+        <span class="pointer-streak"></span>
         <span class="pointer-glow"></span>
         <span class="pointer-dot"></span>
     </div>
     <script>
         (() => {
             const effects = document.querySelector(".pointer-effects");
+            const profileShell = document.querySelector(".profile-shell");
             const glow = document.querySelector(".pointer-glow");
             const dot = document.querySelector(".pointer-dot");
+            const streak = document.querySelector(".pointer-streak");
             const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+            let lastPoint = null;
+            let streakTimer = 0;
+            let scrollTimer = 0;
 
             document.addEventListener("pointermove", (event) => {
                 if (event.pointerType !== "mouse" || reducedMotion.matches) return;
@@ -734,6 +719,17 @@
                 const point = { x: event.clientX, y: event.clientY };
                 glow.style.transform = `translate3d(${point.x}px, ${point.y}px, 0) translate(-50%, -50%)`;
                 dot.style.transform = `translate3d(${point.x}px, ${point.y}px, 0) translate(-50%, -50%)`;
+                if (lastPoint) {
+                    const deltaX = point.x - lastPoint.x;
+                    const deltaY = point.y - lastPoint.y;
+                    const speed = Math.min(Math.hypot(deltaX, deltaY) / 24, 1.4);
+                    const angle = Math.atan2(deltaY, deltaX);
+                    streak.style.transform = `translate3d(${point.x}px, ${point.y}px, 0) translate(-50%, -50%) rotate(${angle}rad) scaleX(${Math.max(speed, 0.35)})`;
+                    streak.classList.add("is-moving");
+                    window.clearTimeout(streakTimer);
+                    streakTimer = window.setTimeout(() => streak.classList.remove("is-moving"), 150);
+                }
+                lastPoint = point;
                 glow.classList.add("is-active");
                 effects.classList.add("is-active");
                 document.body.classList.add("has-custom-cursor");
@@ -741,12 +737,22 @@
                 dot.classList.toggle("is-hovering", Boolean(target));
             }, { passive: true });
 
+            window.addEventListener("scroll", () => {
+                if (reducedMotion.matches) return;
+
+                profileShell.classList.add("is-scrolling");
+                window.clearTimeout(scrollTimer);
+                scrollTimer = window.setTimeout(() => profileShell.classList.remove("is-scrolling"), 140);
+            }, { passive: true });
+
             window.addEventListener("pointerout", (event) => {
                 if (event.relatedTarget === null) {
                     glow.classList.remove("is-active");
                     effects.classList.remove("is-active");
                     dot.classList.remove("is-hovering");
+                    streak.classList.remove("is-moving");
                     document.body.classList.remove("has-custom-cursor");
+                    lastPoint = null;
                 }
             });
         })();
