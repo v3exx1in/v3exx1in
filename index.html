@@ -91,11 +91,7 @@
                     <div class="card-copy">
                         <p class="card-title" data-i18n="playTitle">Currently playing</p>
                         <p class="card-caption now-playing-status" id="now-playing-status" aria-live="polite" data-i18n="notPlaying">Not playing right now</p>
-                        <label class="visually-hidden" for="game-selector" data-i18n="gameSelectorLabel">Choose a game</label>
-                        <select class="game-selector" id="game-selector" disabled>
-                            <option value="" data-i18n="notPlaying">Not playing right now</option>
-                        </select>
-                        <p class="game-storage-note" id="game-storage-note" role="status" data-i18n="gameStorageNote">Saved in this browser</p>
+                        <p class="game-owner-note" data-i18n="gameStatusOwner">Game status is managed by the site owner.</p>
                     </div>
                 </div>
             </article>
@@ -307,9 +303,7 @@
                     playCaption: "Games, videos, and things to come back to.",
                     notPlaying: "Not playing right now",
                     playingNow: "Playing",
-                    gameSelectorLabel: "Choose a game",
-                    gameStorageNote: "Saved in this browser",
-                    gameStorageError: "Could not save this selection in your browser.",
+                    gameStatusOwner: "Game status is managed by the site owner.",
                     gameLibraryError: "Couldn't load the game list. Check that the site server is running.",
                     currentGamesHeading: "Current games",
                     favoriteGamesHeading: "Favorite games",
@@ -374,9 +368,7 @@
                     playCaption: "Игры, видео и то, к чему хочется вернуться.",
                     notPlaying: "Сейчас не играю",
                     playingNow: "Играю",
-                    gameSelectorLabel: "Выбрать игру",
-                    gameStorageNote: "Сохранено в этом браузере",
-                    gameStorageError: "Не удалось сохранить выбор в браузере.",
+                    gameStatusOwner: "Статус игры меняет владелец сайта.",
                     gameLibraryError: "Не удалось загрузить список игр. Проверьте, запущен ли сервер сайта.",
                     currentGamesHeading: "Сейчас в игре",
                     favoriteGamesHeading: "Любимые игры",
@@ -415,24 +407,13 @@
             const languageToggle = document.querySelector("#language-toggle");
             const languageLabel = document.querySelector("#language-label");
             const description = document.querySelector('meta[name="description"]');
-            const gameSelector = document.querySelector("#game-selector");
             const nowPlayingStatus = document.querySelector("#now-playing-status");
-            const gameStorageNote = document.querySelector("#game-storage-note");
             const gameLibraryNote = document.querySelector("#game-library-note");
             const currentGamesList = document.querySelector("#current-games-list");
             const favoriteGamesList = document.querySelector("#favorite-games-list");
-            const gameStorageKey = "v3exx1in.now-playing-game";
             let language = "en";
-            let savedGame = "";
-            let gameStorageAvailable = true;
+            let nowPlayingTitle = "";
             let gameLibraryFailed = false;
-
-            try {
-                savedGame = window.localStorage.getItem(gameStorageKey) || "";
-            } catch (error) {
-                gameStorageAvailable = false;
-                console.error("Could not read the saved game selection.", error);
-            }
 
             function updateThemeLabel() {
                 const isLight = document.body.dataset.theme === "light";
@@ -459,12 +440,10 @@
                 languageLabel.textContent = text.languageName;
                 languageToggle.setAttribute("aria-label", text.languageLabel);
                 languageToggle.setAttribute("aria-pressed", String(language === "ru"));
-                gameSelector.setAttribute("aria-label", text.gameSelectorLabel);
                 if (gameLibraryFailed) {
                     gameLibraryNote.textContent = text.gameLibraryError;
                 }
                 updateNowPlayingStatus();
-                updateGameStorageNote();
                 updateThemeLabel();
                 updateClock();
                 updateWeather();
@@ -473,16 +452,9 @@
 
             function updateNowPlayingStatus() {
                 const text = translations[language];
-                const selectedOption = gameSelector.selectedOptions[0];
-                nowPlayingStatus.textContent = gameSelector.value && selectedOption
-                    ? `${text.playingNow}: ${selectedOption.textContent}`
+                nowPlayingStatus.textContent = nowPlayingTitle
+                    ? `${text.playingNow}: ${nowPlayingTitle}`
                     : text.notPlaying;
-            }
-
-            function updateGameStorageNote() {
-                gameStorageNote.textContent = gameStorageAvailable
-                    ? translations[language].gameStorageNote
-                    : translations[language].gameStorageError;
             }
 
             function createGameCard(game, isCurrent) {
@@ -543,26 +515,25 @@
                         throw new TypeError("The game list has an invalid format.");
                     }
 
+                    const games = [...data.current, ...data.favorites];
+                    if (data.nowPlaying !== null && (
+                        typeof data.nowPlaying !== "string"
+                        || !games.some((game) => game.id === data.nowPlaying)
+                    )) {
+                        throw new TypeError("The selected game is not in the game list.");
+                    }
+
+                    const playingGame = games.find((game) => game.id === data.nowPlaying);
+                    nowPlayingTitle = playingGame ? playingGame.title : "";
                     data.current.forEach((game) => currentGamesList.append(createGameCard(game, true)));
                     data.favorites.forEach((game) => favoriteGamesList.append(createGameCard(game, false)));
 
-                    const defaultOption = gameSelector.options[0];
-                    const options = [...data.current, ...data.favorites].map((game) => {
-                        const option = document.createElement("option");
-                        option.value = game.id;
-                        option.textContent = game.title;
-                        return option;
-                    });
-                    gameSelector.replaceChildren(defaultOption, ...options);
-                    gameSelector.value = options.some((option) => option.value === savedGame) ? savedGame : "";
-                    gameSelector.disabled = false;
                     gameLibraryFailed = false;
                     updateNowPlayingStatus();
                 } catch (error) {
                     console.error("Could not load co-op.json.", error);
                     gameLibraryFailed = true;
                     gameLibraryNote.textContent = translations[language].gameLibraryError;
-                    gameSelector.disabled = true;
                 }
             }
 
@@ -648,18 +619,6 @@
 
             languageToggle.addEventListener("click", () => {
                 setLanguage(language === "en" ? "ru" : "en");
-            });
-
-            gameSelector.addEventListener("change", () => {
-                updateNowPlayingStatus();
-                try {
-                    window.localStorage.setItem(gameStorageKey, gameSelector.value);
-                    gameStorageAvailable = true;
-                } catch (error) {
-                    gameStorageAvailable = false;
-                    console.error("Could not save the selected game.", error);
-                }
-                updateGameStorageNote();
             });
 
             updateClock();

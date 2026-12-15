@@ -784,10 +784,6 @@ button.profile-link {
         font-size: 11px;
     }
 
-    .game-storage-note {
-        font-size: 10px;
-    }
-
     .page-footer {
         align-items: flex-start;
         flex-direction: column;
@@ -943,24 +939,7 @@ button.profile-link {
     gap: 6px;
 }
 
-.game-selector {
-    width: min(100%, 240px);
-    min-height: 28px;
-    margin-top: 4px;
-    padding: 4px 8px;
-    border: 1px solid var(--button-border);
-    border-radius: 9px;
-    background: var(--button-surface);
-    color: var(--button-text);
-    font: inherit;
-    font-size: 10px;
-}
-
-.game-selector:disabled {
-    opacity: 0.65;
-}
-
-.game-storage-note {
+.game-owner-note {
     margin: 3px 0 0;
     color: var(--subtle);
     font-size: 9px;
@@ -1474,13 +1453,6 @@ button.profile-link {
 }
 
 @media (max-width: 440px) {
-    .game-selector {
-        width: 100%;
-        min-height: 44px;
-        margin-top: 7px;
-        font-size: 16px;
-    }
-
     .spotify-button {
         min-height: 44px;
         padding-inline: 11px;
