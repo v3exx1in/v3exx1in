@@ -1,11 +1,7 @@
 # Playing
 
-Choose a game in the **Currently playing** card on the [home page](./index.html). The selection is saved in this browser, so it stays here when you return on this device.
+The [home page](./index.html) has a compact player profile with a short bio, platforms, and location.
 
-This is a manual status, not automatic game detection. Choose **Not playing right now** to clear it.
+The daily note near the top of the [home page](./index.html) is read from `daily-note.txt`. Edit that file directly to change the note; the page has no visitor-facing editor.
 
-See the [current and favorite games](./index.html#game-library).
-
-## Run the live weather widget
-
-Start a terminal in the project folder and run `python server.py`. It serves the site at `http://127.0.0.1:5501/` and provides the cached weather endpoint; a static Live Server preview cannot serve that endpoint.
+Run `python server.py` from this folder to preview the site at `http://127.0.0.1:5501/`.

@@ -1,91 +1,65 @@
 :root {
     color-scheme: dark;
-    --background: #0b0c0e;
-    --surface: rgba(15, 19, 17, 0.84);
-    --border: #2b3530;
-    --text: #e9ecef;
-    --muted: #bbc1c5;
-    --subtle: #888f94;
-    --accent: #71e6a1;
-    --handle-accent: #62e68f;
-    --focus: #71e6a1;
-    --file-label: #a2b9ac;
-    --avatar-border: #414448;
-    --button-border: #34373b;
-    --button-surface: #151719;
-    --button-text: #e0e4e6;
-    --button-hover-border: #43885f;
-    --button-hover-surface: #15231a;
-    --art-border: #304c3b;
-    --art-surface: #131c17;
-    --record-border: #40534d;
-    --record-center: #8cc9aa;
-    --record-inner: #25352e;
-    --record-line: #34413b;
-    --record-dark: #1a2422;
-    --record-glow: rgba(125, 193, 157, 0.16);
-    --record-label: #e5f1e9;
-    --play-glow: rgba(92, 130, 113, 0.34);
-    --play-border: #50685c;
-    --play-surface: #21302a;
-    --play-text: #d7ebdf;
-    --orbit: rgba(142, 186, 164, 0.35);
-    --card-title: #e4eee8;
-    --footer: #80928c;
-    --footer-star: #a8c59d;
-    --cursor-glow: rgba(79, 244, 139, 0.3);
-    --cursor-halo: rgba(79, 244, 139, 0.1);
-    --cursor-neon: rgba(91, 255, 153, 0.98);
-    --cursor-dot: #e8ffef;
-    --cursor-dot-border: #55ed91;
-    --cursor-hover: rgba(79, 244, 139, 0.28);
+    --background: #16090b;
+    --surface: rgba(31, 14, 17, 0.88);
+    --border: #4a252a;
+    --text: #f5ebeb;
+    --muted: #d8c2c3;
+    --subtle: #ae9093;
+    --accent: #f06b77;
+    --handle-accent: #ff737d;
+    --focus: #ff8a91;
+    --file-label: #d1a5a9;
+    --avatar-border: #71343b;
+    --button-border: #563039;
+    --button-surface: #281419;
+    --button-text: #f3e5e6;
+    --button-hover-border: #b94b56;
+    --button-hover-surface: #3a171e;
+    --art-border: #71343b;
+    --art-surface: #281216;
+    --card-title: #f3dfe1;
+    --footer: #b09195;
+    --cursor-glow: rgba(240, 85, 101, 0.3);
+    --cursor-halo: rgba(240, 85, 101, 0.1);
+    --cursor-neon: rgba(255, 91, 110, 0.98);
+    --cursor-dot: #fff0f1;
+    --cursor-dot-border: #ed5567;
+    --cursor-hover: rgba(240, 85, 101, 0.28);
     --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body[data-theme="light"] {
     color-scheme: light;
-    --background: #f1f5f2;
+    --background: #fff7f4;
     --surface: rgba(255, 255, 255, 0.84);
-    --border: #d5e0dc;
-    --text: #24352e;
-    --muted: #475b52;
-    --subtle: #6c8077;
-    --accent: #25834e;
-    --handle-accent: #25834e;
-    --focus: #25834e;
-    --file-label: #71847a;
-    --avatar-border: #ccd9d2;
-    --button-border: #d2ded8;
+    --border: #ead2d0;
+    --text: #3a2023;
+    --muted: #68484b;
+    --subtle: #86696c;
+    --accent: #bd3344;
+    --handle-accent: #bd3344;
+    --focus: #bd3344;
+    --file-label: #8a6266;
+    --avatar-border: #e3c3c2;
+    --button-border: #e5ccca;
     --button-surface: rgba(255, 255, 255, 0.76);
-    --button-text: #33463d;
-    --button-hover-border: #8fbba0;
-    --button-hover-surface: #e4f2e9;
-    --art-border: #d0ddd5;
-    --art-surface: #e7efea;
-    --record-border: #b3c9bc;
-    --record-center: #579775;
-    --record-inner: #d1e4d8;
-    --record-line: #c1d5ca;
-    --record-dark: #e5eee8;
-    --record-glow: rgba(73, 139, 101, 0.16);
-    --record-label: #f4fbf6;
-    --play-glow: rgba(121, 164, 141, 0.3);
-    --play-border: #b1c9ba;
-    --play-surface: #dcebe1;
-    --play-text: #315a43;
-    --orbit: rgba(86, 137, 108, 0.34);
-    --card-title: #2d4036;
-    --footer: #75877e;
-    --footer-star: #669d78;
-    --cursor-glow: rgba(44, 160, 88, 0.24);
-    --cursor-halo: rgba(44, 160, 88, 0.08);
-    --cursor-neon: rgba(37, 131, 78, 0.9);
-    --cursor-dot: #f3fff6;
-    --cursor-dot-border: #25834e;
-    --cursor-hover: rgba(44, 160, 88, 0.18);
+    --button-text: #533438;
+    --button-hover-border: #d79195;
+    --button-hover-surface: #fff0ee;
+    --art-border: #e7c7c5;
+    --art-surface: #f7e7e4;
+    --card-title: #4e282d;
+    --footer: #886b6f;
+    --cursor-glow: rgba(196, 48, 65, 0.24);
+    --cursor-halo: rgba(196, 48, 65, 0.08);
+    --cursor-neon: rgba(189, 51, 68, 0.9);
+    --cursor-dot: #fff7f4;
+    --cursor-dot-border: #bd3344;
+    --cursor-hover: rgba(196, 48, 65, 0.18);
     background:
-        radial-gradient(ellipse at 32% 8%, rgba(111, 190, 139, 0.24), transparent 32rem),
-        radial-gradient(ellipse at 85% 70%, rgba(105, 165, 124, 0.14), transparent 34rem),
+        radial-gradient(ellipse at 32% 8%, rgba(217, 101, 112, 0.18), transparent 32rem),
+        radial-gradient(ellipse at 85% 70%, rgba(155, 48, 62, 0.12), transparent 34rem),
         var(--background);
 }
 
@@ -103,8 +77,8 @@ body {
     min-height: 100vh;
     margin: 0;
     background:
-        radial-gradient(ellipse at 32% 8%, rgba(55, 150, 91, 0.13), transparent 32rem),
-        radial-gradient(ellipse at 85% 70%, rgba(67, 125, 83, 0.1), transparent 34rem),
+        radial-gradient(ellipse at 32% 8%, rgba(164, 40, 54, 0.19), transparent 32rem),
+        radial-gradient(ellipse at 85% 70%, rgba(110, 31, 43, 0.14), transparent 34rem),
         var(--background);
     color: var(--text);
     font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
@@ -123,9 +97,10 @@ button:focus-visible {
 }
 
 .profile-shell {
+    position: relative;
     width: min(856px, calc(100% - 32px));
     margin: 0 auto;
-    padding: 24px 0 28px;
+    padding: 24px 0 150px;
     transition: filter 160ms ease-out;
 }
 
@@ -281,7 +256,7 @@ button.profile-link {
 
 .collection-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
     margin-top: 12px;
 }
@@ -292,7 +267,7 @@ button.profile-link {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    margin: clamp(240px, 36vh, 380px) auto 232px;
+    margin: clamp(112px, 18vh, 148px) auto 48px;
     color: var(--muted);
     font-size: 11px;
     font-weight: 600;
@@ -327,7 +302,7 @@ button.profile-link {
 
 .status-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
 }
 
@@ -361,7 +336,7 @@ button.profile-link {
 
 .details-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     margin-top: 14px;
 }
@@ -378,44 +353,6 @@ button.profile-link {
     color: var(--text);
     font-size: 18px;
     letter-spacing: -0.04em;
-}
-
-.detail-list {
-    display: grid;
-    gap: 9px;
-}
-
-.detail-item {
-    padding: 12px 14px;
-    border: 1px solid var(--button-border);
-    border-radius: 12px;
-    background: var(--button-surface);
-}
-
-.detail-item p {
-    margin: 0;
-}
-
-.detail-title {
-    color: var(--card-title);
-    font-size: 14px;
-    font-weight: 650;
-}
-
-.detail-item p + p {
-    margin-top: 5px;
-    color: var(--subtle);
-    font-size: 12px;
-}
-
-.detail-link {
-    border-bottom: 1px solid transparent;
-    transition: color 160ms ease, border-color 160ms ease;
-}
-
-.detail-link:hover {
-    border-color: var(--accent);
-    color: var(--accent);
 }
 
 .collection-card {
@@ -448,59 +385,6 @@ button.profile-link {
     background: var(--art-surface);
 }
 
-.record {
-    width: 52px;
-    height: 52px;
-    border: 1px solid var(--record-border);
-    border-radius: 50%;
-    background:
-        radial-gradient(circle, var(--record-center) 0 8px, var(--record-inner) 9px 14px, transparent 15px),
-        repeating-radial-gradient(circle, var(--record-line) 0 2px, var(--record-dark) 3px 5px);
-    box-shadow: 0 0 24px var(--record-glow);
-}
-
-.record-label {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    color: var(--record-label);
-    font-size: 9px;
-    transform: translate(-50%, -50%);
-}
-
-.play-art {
-    background:
-        radial-gradient(circle at 50% 48%, var(--play-glow), transparent 53%),
-        var(--art-surface);
-}
-
-.play-icon {
-    z-index: 1;
-    width: 32px;
-    height: 32px;
-    display: grid;
-    place-items: center;
-    padding-left: 3px;
-    border: 1px solid var(--play-border);
-    border-radius: 50%;
-    background: var(--play-surface);
-    color: var(--play-text);
-    font-size: 14px;
-}
-
-.orbit {
-    position: absolute;
-    width: 56px;
-    height: 27px;
-    border: 1px solid var(--orbit);
-    border-radius: 50%;
-    transform: rotate(38deg);
-}
-
-.orbit-two {
-    transform: rotate(-38deg);
-}
-
 .card-copy {
     min-width: 0;
 }
@@ -522,10 +406,6 @@ button.profile-link {
     line-height: 1.55;
 }
 
-#videos {
-    scroll-margin-top: 22px;
-}
-
 .page-footer {
     display: flex;
     align-items: center;
@@ -533,11 +413,6 @@ button.profile-link {
     padding: 25px 3px 0;
     color: var(--footer);
     font-size: 12px;
-}
-
-.footer-star {
-    padding-left: 3px;
-    color: var(--footer-star);
 }
 
 @media (max-width: 760px) {
@@ -701,28 +576,12 @@ button.profile-link {
 
     .scroll-cue {
         min-height: 44px;
-        margin: clamp(64px, 12vh, 104px) auto 30px;
+        margin: clamp(112px, 18vh, 148px) auto 30px;
     }
 
     .status-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 8px;
-    }
-
-    .status-card:first-child {
-        grid-column: 1;
-        grid-row: 1;
-    }
-
-    .weather-card {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        min-height: 0;
-    }
-
-    .status-card:last-child {
-        grid-column: 2;
-        grid-row: 1;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
     }
 
     .status-card {
@@ -751,39 +610,6 @@ button.profile-link {
         font-size: 17px;
     }
 
-    .current-game-card {
-        gap: 9px;
-        padding: 8px;
-    }
-
-    .current-game-card .game-art {
-        width: 68px;
-        height: 84px;
-        flex-basis: 68px;
-    }
-
-    .current-game-title {
-        font-size: 14px;
-    }
-
-    .favorites-grid {
-        gap: 9px;
-    }
-
-    .favorite-game-card {
-        padding: 6px;
-        border-radius: 12px;
-    }
-
-    .favorite-game-card .game-art {
-        aspect-ratio: 0.82;
-    }
-
-    .favorite-game-title {
-        min-height: 38px;
-        font-size: 11px;
-    }
-
     .page-footer {
         align-items: flex-start;
         flex-direction: column;
@@ -791,10 +617,6 @@ button.profile-link {
         padding: 18px 3px 0;
     }
 
-    .record {
-        width: 50px;
-        height: 50px;
-    }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -901,199 +723,473 @@ button.profile-link {
     transition: transform 220ms ease, box-shadow 220ms ease;
 }
 
-.visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-}
-
-.weather-card {
-    min-height: 180px;
-}
-
-.weather-card .status-value {
-    margin-top: 7px;
-}
-
-.weather-card .status-caption {
-    margin-top: 2px;
-}
-
-.weather-wind,
-.weather-updated,
-.weather-attribution {
-    margin: 5px 0 0;
-    color: var(--subtle);
-    font-size: 11px;
-    line-height: 1.4;
-}
-
-.weather-attribution {
+.player-profile-card {
     display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
+    flex-direction: column;
+    justify-content: center;
 }
 
-.game-owner-note {
-    margin: 3px 0 0;
-    color: var(--subtle);
+.player-live-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: auto;
+    color: #86dca8;
     font-size: 9px;
-    line-height: 1.35;
+    font-weight: 750;
+    letter-spacing: 0.07em;
 }
 
-.game-library {
-    grid-column: 1 / -1;
-    min-height: 0;
+.player-live-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #35c879;
+    box-shadow: 0 0 8px rgba(53, 200, 121, 0.5);
 }
 
-.game-section-heading {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-}
-
-.game-section-heading h2 {
-    margin-bottom: 12px;
-}
-
-.favorites-heading {
-    margin-top: 20px;
-}
-
-.current-games-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-}
-
-.current-game-card {
-    min-width: 0;
+.pet-widget {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 10px;
-    border: 1px solid var(--button-border);
-    border-radius: 13px;
-    background: var(--button-surface);
+    margin-top: 14px;
 }
 
-.game-art {
+.pet-stage {
     position: relative;
-    min-width: 0;
+    width: 86px;
+    height: 86px;
+    flex: 0 0 86px;
     display: grid;
     place-items: center;
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    color: #fff;
-    text-align: center;
+    border: 1px solid rgba(240, 107, 119, 0.22);
+    border-radius: 18px;
+    background:
+        radial-gradient(circle at 50% 70%, rgba(240, 107, 119, 0.2), transparent 58%),
+        var(--button-surface);
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    transition: border-color 160ms ease, transform 160ms ease;
 }
 
-.game-art-image {
+.pet-stage:hover {
+    border-color: var(--accent);
+}
+
+.pet-stage:active {
+    transform: scale(0.96);
+}
+
+.pet-face {
+    position: relative;
+    width: 52px;
+    height: 46px;
+    display: block;
+    border: 1px solid rgba(255, 221, 225, 0.65);
+    border-radius: 18px 18px 15px 15px;
+    background: linear-gradient(145deg, #ff9da7, #d74b62);
+    box-shadow: 0 8px 18px rgba(201, 49, 70, 0.3);
+    animation: pet-float 2.8s ease-in-out infinite;
+}
+
+.pet-face::before,
+.pet-face::after {
     position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    top: -7px;
+    width: 14px;
+    height: 14px;
+    border: 1px solid rgba(255, 221, 225, 0.6);
+    border-radius: 5px 5px 2px 2px;
+    background: #e7677b;
+    content: "";
 }
 
-.current-game-card .game-art {
-    width: 82px;
-    height: 100px;
-    flex: 0 0 82px;
-    border-radius: 10px;
+.pet-face::before {
+    left: 5px;
+    transform: rotate(-24deg);
 }
 
-.game-art-mark {
-    max-width: 90%;
-    font-size: 15px;
-    font-weight: 800;
-    letter-spacing: 0.04em;
-    line-height: 1.15;
-    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+.pet-face::after {
+    right: 5px;
+    transform: rotate(24deg);
 }
 
-.current-game-title {
-    color: var(--card-title);
-    font-size: 15px;
+.pet-eye {
+    position: absolute;
+    top: 19px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #35171f;
+    transition: opacity 100ms ease, transform 100ms ease;
+}
+
+.pet-eye--left {
+    left: 13px;
+}
+
+.pet-eye--right {
+    right: 13px;
+}
+
+.pet-eye-caret {
+    position: absolute;
+    top: 19px;
+    width: 7px;
+    height: 7px;
+    color: #35171f;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 12px;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0;
+    pointer-events: none;
+    transform: scale(0.65);
+    transition: opacity 100ms ease, transform 100ms ease;
+    -webkit-text-stroke: 0.8px #35171f;
+}
+
+.pet-eye-caret::after {
+    position: absolute;
+    top: -3px;
+    left: 0;
+    content: "^";
+}
+
+.pet-eye-caret--left {
+    left: 12px;
+}
+
+.pet-eye-caret--right {
+    right: 12px;
+}
+
+.pet-face.is-petted .pet-eye-caret {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.pet-face.is-petted .pet-eye {
+    opacity: 0;
+    transform: scale(0.65);
+}
+
+.pet-cheek {
+    position: absolute;
+    top: 26px;
+    width: 7px;
+    height: 4px;
+    border-radius: 50%;
+    background: rgba(255, 210, 194, 0.8);
+}
+
+.pet-cheek--left {
+    left: 7px;
+}
+
+.pet-cheek--right {
+    right: 7px;
+}
+
+.pet-mouth {
+    position: absolute;
+    top: 26px;
+    left: 50%;
+    width: 7px;
+    height: 4px;
+    border-bottom: 1.5px solid #35171f;
+    border-radius: 50%;
+    transform: translateX(-50%);
+}
+
+.pet-spark {
+    position: absolute;
+    color: #ffd27b;
+    text-shadow: 0 0 10px rgba(255, 210, 123, 0.7);
+}
+
+.pet-spark--one {
+    top: 11px;
+    right: 11px;
+    font-size: 12px;
+}
+
+.pet-spark--two {
+    bottom: 11px;
+    left: 9px;
+    font-size: 10px;
+}
+
+.pet-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.pet-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.pet-heading h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 17px;
+    letter-spacing: -0.035em;
+}
+
+.pet-level {
+    padding: 2px 6px;
+    border: 1px solid rgba(240, 107, 119, 0.28);
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: 8px;
+    font-weight: 750;
+}
+
+.pet-description,
+.pet-reaction {
+    margin: 4px 0 0;
+    color: var(--subtle);
+    font-size: 10px;
     line-height: 1.4;
 }
 
-.favorites-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 11px;
-}
-
-.favorite-game-card {
-    min-width: 0;
-    padding: 7px;
+.pet-reaction {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 28px;
+    margin-top: 7px;
+    padding: 5px 8px;
     border: 1px solid var(--button-border);
-    border-radius: 14px;
+    border-radius: 9px;
     background: var(--button-surface);
-    transition:
-        transform 420ms var(--ease-smooth),
-        border-color 320ms ease,
-        box-shadow 420ms ease,
-        background-color 320ms ease;
+    color: var(--accent);
+    font-weight: 700;
 }
 
-.favorite-game-card .game-art {
-    width: 100%;
-    aspect-ratio: 0.76;
-    border-radius: 10px;
+.pet-reaction::before {
+    position: absolute;
+    top: -4px;
+    left: 10px;
+    width: 6px;
+    height: 6px;
+    border-top: 1px solid var(--button-border);
+    border-left: 1px solid var(--button-border);
+    background: var(--button-surface);
+    content: "";
+    transform: rotate(45deg);
 }
 
-.favorite-game-title {
-    min-height: 34px;
-    display: flex;
-    align-items: center;
-    margin: 2px 2px 0;
-    color: var(--card-title);
-    font-size: 12px;
+.pet-action {
+    min-height: 29px;
+    margin-top: 7px;
+    padding: 0 9px;
+    border: 1px solid var(--button-border);
+    border-radius: 8px;
+    background: var(--button-surface);
+    color: var(--accent);
+    font: inherit;
+    font-size: 10px;
     font-weight: 650;
-    line-height: 1.35;
+    cursor: pointer;
+    transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
 }
 
-.game-art--it-takes-two {
-    background: linear-gradient(145deg, #78c493, #4a7562 52%, #263c32);
+.pet-action:hover {
+    transform: translateY(-1px);
+    border-color: var(--accent);
+    background: var(--button-hover-surface);
 }
 
-.game-art--gta-v-legacy,
-.game-art--gta-v {
-    background: linear-gradient(145deg, #9fbf72, #56815b 52%, #293a30);
+.about-card,
+.collection-card,
+.status-card,
+.detail-card,
+.project-item,
+.profile-link,
+.pet-stage,
+.pet-action {
+    position: relative;
 }
 
-.game-art--mortal-kombat {
-    background: linear-gradient(145deg, #9b4134, #312b30 57%, #171a20);
+.about-card::before {
+    position: absolute;
+    top: 3px;
+    right: 12px;
+    left: 12px;
+    height: 6px;
+    border-radius: 999px;
+    background:
+        radial-gradient(circle, #ffd27b 0 1.7px, transparent 2.4px) 2px 0 / 24px 6px repeat-x,
+        radial-gradient(circle, #f06b77 0 1.7px, transparent 2.4px) 14px 0 / 24px 6px repeat-x,
+        linear-gradient(180deg, transparent 2px, rgba(255, 215, 140, 0.22) 2px 3px, transparent 3px);
+    content: "";
+    opacity: 0.78;
+    pointer-events: none;
 }
 
-.game-art--mortal-kombat-11 {
-    background: linear-gradient(145deg, #b37a3b, #554334 55%, #202326);
+.collection-card::before {
+    position: absolute;
+    top: 5px;
+    right: 13px;
+    color: #b9e8ff;
+    content: "❄";
+    font-size: 13px;
+    text-shadow: 0 0 8px rgba(185, 232, 255, 0.65);
+    pointer-events: none;
 }
 
-.game-art--detroit {
-    background: linear-gradient(145deg, #4a9ab1, #2d5264 55%, #1c2832);
+.collection-card::after {
+    position: absolute;
+    top: 10px;
+    right: 31px;
+    width: 8px;
+    height: 8px;
+    border: 1px solid rgba(255, 225, 195, 0.7);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%, #ffb1a8, #d83f57 68%);
+    box-shadow: 0 0 8px rgba(216, 63, 87, 0.45);
+    content: "";
+    pointer-events: none;
 }
 
-.game-art--red-dead {
-    background: linear-gradient(145deg, #c79566, #724d3a 55%, #302a27);
+.status-card::before {
+    position: absolute;
+    top: 7px;
+    right: 15px;
+    width: 9px;
+    height: 9px;
+    border: 1px solid rgba(255, 231, 189, 0.75);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%, #fff0b5, #e34f62 70%);
+    box-shadow: 0 0 9px rgba(227, 79, 98, 0.48);
+    content: "";
+    pointer-events: none;
 }
 
-.game-art--fortnite {
-    background: linear-gradient(145deg, #8b70cf, #4b78b7 55%, #263b67);
+.status-card::after {
+    position: absolute;
+    top: 3px;
+    right: 18px;
+    width: 3px;
+    height: 5px;
+    border-top: 1px solid rgba(255, 231, 189, 0.7);
+    border-right: 1px solid rgba(255, 231, 189, 0.7);
+    border-left: 1px solid rgba(255, 231, 189, 0.7);
+    content: "";
+    pointer-events: none;
 }
 
-.game-art--minecraft {
-    background: linear-gradient(145deg, #87ae61 0 45%, #8d5d42 46% 75%, #4f6578 76%);
+.status-card.player-profile-card::before {
+    background: radial-gradient(circle at 30% 25%, #e8ffd9, #51a66b 70%);
+    box-shadow: 0 0 9px rgba(81, 166, 107, 0.48);
 }
 
-.game-library-note:empty {
-    display: none;
+.detail-card::before,
+.detail-card::after {
+    position: absolute;
+    color: #ffd27b;
+    content: "✦";
+    font-size: 11px;
+    text-shadow: 0 0 8px rgba(255, 210, 123, 0.65);
+    pointer-events: none;
+}
+
+.detail-card::before {
+    top: 6px;
+    right: 13px;
+}
+
+.detail-card::after {
+    top: 15px;
+    right: 27px;
+    color: #b9e8ff;
+    content: "✧";
+}
+
+.project-item:nth-child(odd)::before,
+.project-item:nth-child(even)::before {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+    pointer-events: none;
+}
+
+.project-item:nth-child(odd)::before {
+    width: 8px;
+    height: 8px;
+    border: 1px solid rgba(255, 231, 189, 0.75);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%, #ffb1a8, #d83f57 70%);
+    box-shadow: 0 0 8px rgba(216, 63, 87, 0.42);
+    content: "";
+}
+
+.project-item:nth-child(even)::before {
+    color: #b9e8ff;
+    content: "❄";
+    font-size: 12px;
+    text-shadow: 0 0 7px rgba(185, 232, 255, 0.6);
+}
+
+.profile-links .profile-link::before {
+    position: absolute;
+    top: 2px;
+    right: 6px;
+    font-size: 8px;
+    pointer-events: none;
+}
+
+.profile-links .profile-link:nth-child(1)::before {
+    color: #b9e8ff;
+    content: "❄";
+}
+
+.profile-links .profile-link:nth-child(2)::before {
+    color: #ffd27b;
+    content: "✦";
+}
+
+.profile-links .profile-link:nth-child(3)::before {
+    color: #86dca8;
+    content: "●";
+}
+
+.pet-stage::before {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    color: #b9e8ff;
+    content: "❄";
+    font-size: 9px;
+    text-shadow: 0 0 6px rgba(185, 232, 255, 0.65);
+    pointer-events: none;
+}
+
+.pet-action::before {
+    position: absolute;
+    top: 2px;
+    right: 6px;
+    color: #ffd27b;
+    content: "✧";
+    font-size: 8px;
+    pointer-events: none;
+}
+
+@keyframes pet-float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
@@ -1108,26 +1204,9 @@ button.profile-link {
     .detail-card:hover {
         transform: translateY(-3px);
         border-color: var(--button-hover-border);
-        box-shadow: 0 18px 40px rgba(30, 170, 87, 0.12);
+        box-shadow: 0 18px 40px rgba(190, 48, 65, 0.13);
     }
 
-    .favorite-game-card:hover {
-        transform: translateY(-6px) scale(1.035);
-        border-color: var(--accent);
-        background: var(--surface);
-        box-shadow: 0 16px 34px rgba(30, 170, 87, 0.16);
-    }
-
-    .favorite-game-card:hover .game-art {
-        transform: scale(1.015);
-    }
-
-    .favorite-game-card .game-art {
-        transition: transform 520ms var(--ease-smooth), filter 520ms ease;
-    }
-
-    .current-game-card,
-    .detail-item,
     .project-item {
         transition:
             transform 360ms var(--ease-smooth),
@@ -1135,236 +1214,120 @@ button.profile-link {
             box-shadow 360ms ease;
     }
 
-    .current-game-card:hover,
-    .detail-item:hover,
     .project-item:hover {
         transform: translateY(-3px);
         border-color: var(--button-hover-border);
-        box-shadow: 0 12px 26px rgba(30, 170, 87, 0.1);
+        box-shadow: 0 12px 26px rgba(190, 48, 65, 0.1);
     }
 }
 
 @media (max-width: 760px) {
-    .game-library {
-        grid-column: auto;
-    }
-
-    .current-games-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .favorites-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+    .status-card.player-profile-card {
+        grid-column: 1 / -1;
     }
 }
 
 @media (max-width: 440px) {
-    .favorites-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
-    .current-game-card {
-        gap: 11px;
-    }
-
-    .weather-card {
-        min-height: 180px;
+    .status-card.player-profile-card {
+        grid-row: 2;
+        grid-column: 1 / -1;
     }
 }
 
-.spotify-summary-actions,
-.spotify-panel-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 7px;
-    margin-top: 8px;
+body::before {
+    position: fixed;
+    z-index: 4;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 14px;
+    border-bottom: 1px solid rgba(255, 215, 169, 0.18);
+    background:
+        radial-gradient(circle, #ffd78c 0 2px, transparent 3px) 5px 2px / 56px 10px repeat-x,
+        radial-gradient(circle, #ff6874 0 2px, transparent 3px) 30px 6px / 56px 10px repeat-x,
+        linear-gradient(180deg, rgba(28, 12, 15, 0.92), rgba(28, 12, 15, 0.18));
+    content: "";
+    pointer-events: none;
 }
 
-.spotify-button {
-    min-height: 28px;
-    padding: 0 10px;
-    border: 1px solid var(--button-border);
-    border-radius: 8px;
-    background: var(--button-surface);
-    color: var(--button-text);
-    font: inherit;
-    font-size: 11px;
-    font-weight: 650;
-    cursor: pointer;
-    transition: border-color 150ms ease, background 150ms ease, color 150ms ease;
+.greeting-art {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(255, 215, 140, 0.32), transparent 58%),
+        linear-gradient(145deg, #812b35, #32151c);
+    color: #ffe5ac;
+    font-size: 34px;
+    text-shadow: 0 0 22px rgba(255, 190, 116, 0.7);
 }
 
-.spotify-button:hover {
-    border-color: var(--handle-accent);
-    background: var(--button-hover-surface);
-    color: var(--handle-accent);
-}
-
-.spotify-button:disabled {
-    cursor: wait;
-    opacity: 0.6;
-}
-
-.spotify-track-link {
-    color: var(--accent);
-    font-size: 11px;
-    font-weight: 600;
-}
-
-.spotify-track-link[hidden],
-.spotify-disconnect[hidden] {
-    display: none;
-}
-
-.listening-panel,
-.projects-card {
-    grid-column: 1 / -1;
-    min-height: 0;
-}
-
-.listening-heading {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 14px;
-}
-
-.listening-heading h2 {
-    margin-bottom: 5px;
-}
-
-.spotify-current-status,
-.spotify-message,
-.spotify-setup-copy {
-    margin: 0;
-    color: var(--subtle);
-    font-size: 12px;
-    line-height: 1.55;
-}
-
-.spotify-panel-actions {
-    margin-top: 0;
-}
-
-.spotify-recent-list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 9px;
-    margin: 15px 0 10px;
-    padding: 0;
-    list-style: none;
-}
-
-.spotify-track-row {
-    min-width: 0;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 9px;
-    border: 1px solid var(--button-border);
-    border-radius: 10px;
-    background: var(--button-surface);
-}
-
-.spotify-track-art {
-    width: 42px;
-    height: 42px;
-    flex: 0 0 42px;
-    border-radius: 7px;
-    background: var(--art-surface);
-    object-fit: cover;
-}
-
-.spotify-track-info {
-    min-width: 0;
-}
-
-.spotify-track-name,
-.spotify-track-artist,
-.spotify-track-played {
-    display: block;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-
-.spotify-track-name {
-    color: var(--card-title);
-    font-size: 12px;
-    font-weight: 650;
-}
-
-.spotify-track-artist,
-.spotify-track-played {
-    margin-top: 3px;
-    color: var(--subtle);
-    font-size: 10px;
-}
-
-.spotify-settings {
-    margin-top: 12px;
-    padding-top: 10px;
-    border-top: 1px solid var(--border);
-}
-
-.spotify-settings summary {
-    width: max-content;
-    color: var(--file-label);
-    font-size: 11px;
-    font-weight: 650;
-    cursor: pointer;
-}
-
-.spotify-setup-copy {
-    max-width: 620px;
-    margin-top: 9px;
-}
-
-.spotify-settings label {
-    display: block;
-    margin-top: 11px;
-    color: var(--muted);
-    font-size: 11px;
-    font-weight: 600;
-}
-
-.spotify-client-form {
-    display: flex;
-    gap: 8px;
-    margin-top: 5px;
-}
-
-.spotify-client-form input {
-    width: min(100%, 340px);
-    min-height: 32px;
-    padding: 5px 9px;
-    border: 1px solid var(--button-border);
-    border-radius: 8px;
-    background: var(--button-surface);
-    color: var(--text);
-    font: inherit;
-    font-size: 11px;
-}
-
-.spotify-redirect-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 7px;
-    margin-top: 10px;
-    color: var(--subtle);
-    font-size: 10px;
-}
-
-.spotify-redirect-row code {
-    color: var(--text);
+.daily-note-content {
+    white-space: pre-wrap;
     overflow-wrap: anywhere;
 }
 
-.spotify-disconnect {
-    margin-top: 10px;
+.project-title-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.project-status {
+    flex: 0 0 auto;
+    padding: 3px 7px;
+    border: 1px solid rgba(243, 185, 71, 0.35);
+    border-radius: 999px;
+    background: rgba(243, 185, 71, 0.13);
+    color: #f3bd55;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.project-status--active {
+    border-color: rgba(240, 107, 119, 0.32);
+    background: rgba(240, 107, 119, 0.12);
+    color: var(--accent);
+}
+
+.project-note {
+    color: var(--subtle);
+    font-size: 10px;
+}
+
+.snowfall {
+    position: fixed;
+    z-index: 2;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.snowfall i {
+    position: absolute;
+    top: -12px;
+    left: var(--snow-x);
+    width: var(--snow-size);
+    height: var(--snow-size);
+    border-radius: 50%;
+    background: rgba(255, 250, 249, 0.78);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.35);
+    animation: snow-fall var(--snow-duration) linear var(--snow-delay) infinite;
+}
+
+@keyframes snow-fall {
+    to {
+        transform: translate3d(var(--snow-drift), 110vh, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snowfall {
+        display: none;
+    }
+}
+
+.projects-card {
+    grid-column: 1 / -1;
+    min-height: 0;
 }
 
 .projects-grid {
@@ -1412,33 +1375,12 @@ button.profile-link {
 }
 
 @media (max-width: 760px) {
-    .listening-panel,
     .projects-card {
         grid-column: auto;
     }
 
-    .listening-heading {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .spotify-recent-list {
-        grid-template-columns: 1fr;
-    }
-
     .projects-grid {
         grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 440px) {
-    .spotify-client-form {
-        align-items: stretch;
-        flex-direction: column;
-    }
-
-    .spotify-client-form input {
-        width: 100%;
     }
 }
 
@@ -1452,32 +1394,3 @@ button.profile-link {
     }
 }
 
-@media (max-width: 440px) {
-    .spotify-button {
-        min-height: 44px;
-        padding-inline: 11px;
-        font-size: 12px;
-    }
-
-    .spotify-panel-actions {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 8px;
-    }
-
-    .spotify-panel-actions .spotify-button {
-        width: 100%;
-    }
-
-    .spotify-client-form input {
-        min-height: 44px;
-        font-size: 16px;
-    }
-
-    .spotify-settings summary {
-        min-height: 44px;
-        display: flex;
-        align-items: center;
-    }
-}

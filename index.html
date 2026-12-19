@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#0b0c0e">
-    <meta name="description" content="Hi, I'm a player from Ukraine. I like to play with someone tho)">
-    <title>v3exx1in — my corner lll</title>
-    <link rel="icon" type="image/png" sizes="40x40" href="./favicon.png?v=3">
+    <meta name="theme-color" content="#16090b">
+    <meta name="description" content="A gamer profile for v3exx1in.">
+    <title>v3exx1in — profile</title>
+    <link rel="icon" type="image/jpeg" href="images/santa-cat.jpg">
     <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body data-theme="dark">
@@ -22,13 +22,13 @@
 
             <div class="identity">
                 <img class="avatar" src="images/profile-picture.jpg" alt="Profile picture of v3exx1in" width="132" height="132">
-                <h1 id="about-title"><span data-i18n="greeting">Hey, I'm</span> <span class="handle">v3exx1in</span><img class="brand-mark" src="./favicon.png?v=3" alt="" width="34" height="34"></h1>
+                <h1 id="about-title"><span data-i18n="greeting">Hey, I'm</span> <span class="handle">v3exx1in</span><img class="brand-mark" src="images/profile-picture.jpg" alt="" width="34" height="34"></h1>
             </div>
 
             <p class="bio" data-i18n="bio">Hi, I'm a player from Ukraine. I like to play with someone tho)</p>
 
             <nav class="profile-links" aria-label="Profile actions">
-                <a class="profile-link" href="https://discord.com/users/922854598086107178" target="_blank" rel="noopener noreferrer">
+                <a class="profile-link" href="https://discord.com/users/922854598086107178" target="_blank" rel="noopener noreferrer" aria-label="Discord">
                     <svg aria-hidden="true" viewBox="0 0 20 20">
                         <path d="M5.2 5.2A12 12 0 0 1 8 4.3l.4.8a10 10 0 0 1 3.2 0l.4-.8a12 12 0 0 1 2.8.9c1.7 2.5 2.2 5 1.9 7.5a11 11 0 0 1-3.4 1.7l-.7-1.1M7.4 13.3l-.7 1.1a11 11 0 0 1-3.4-1.7c-.3-2.5.2-5 1.9-7.5"></path>
                         <path d="M7.2 10.1h.01M12.8 10.1h.01M7.3 12c1.6 1.2 3.8 1.2 5.4 0"></path>
@@ -49,49 +49,20 @@
         </section>
 
         <section class="collection-grid" id="collections" aria-label="Things I enjoy">
-            <article class="collection-card spotify-summary" id="music">
+            <article class="collection-card" id="daily-note">
                 <div class="file-label">
                     <svg aria-hidden="true" viewBox="0 0 20 20">
-                        <path d="M8 14.5V4.8l8-1.6v9.3M8 7l8-1.6"></path>
-                        <ellipse cx="5.5" cy="14.8" rx="2.5" ry="1.7"></ellipse>
-                        <ellipse cx="13.5" cy="12.8" rx="2.5" ry="1.7"></ellipse>
+                        <path d="M10 2.5 12 7l4.8.6-3.5 3.2.9 4.7-4.2-2.4-4.2 2.4.9-4.7-3.5-3.2L8 7z"></path>
                     </svg>
-                    <a class="file-link" href="listening-room.md">listening-room.md</a>
+                    <span data-i18n="messageFile">daily-note.txt</span>
                 </div>
                 <div class="card-content">
-                    <div class="artwork record-art" aria-hidden="true">
-                        <span class="record"></span>
-                        <span class="record-label">♪</span>
+                    <div class="artwork greeting-art" aria-hidden="true">
+                        <span>✦</span>
                     </div>
                     <div class="card-copy">
-                        <p class="card-title" id="spotify-track-title">Spotify not connected</p>
-                        <p class="card-caption" id="spotify-track-subtitle">Connect Spotify to see what I'm listening to.</p>
-                        <div class="spotify-summary-actions">
-                            <button class="spotify-button" id="spotify-connect" type="button" data-i18n="spotifyConnect">Connect Spotify</button>
-                            <a class="spotify-track-link" id="spotify-open-track" href="#" target="_blank" rel="noopener noreferrer" hidden data-i18n="spotifyOpenTrack">Open in Spotify</a>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="collection-card" id="games">
-                <div class="file-label">
-                    <svg aria-hidden="true" viewBox="0 0 20 20">
-                        <path d="M6.3 7h7.4a3 3 0 0 1 2.8 2l1.1 3.4a1.8 1.8 0 0 1-2.9 1.9l-2-1.7H7.3l-2 1.7a1.8 1.8 0 0 1-2.9-1.9L3.5 9a3 3 0 0 1 2.8-2Z"></path>
-                        <path d="M6.5 9.5v3M5 11h3M13.5 10h.01M15.5 12h.01"></path>
-                    </svg>
-                    <a class="file-link" href="playing.md">playing.md</a>
-                </div>
-                <div class="card-content">
-                    <div class="artwork play-art" aria-hidden="true">
-                        <span class="play-icon">▶</span>
-                        <span class="orbit orbit-one"></span>
-                        <span class="orbit orbit-two"></span>
-                    </div>
-                    <div class="card-copy">
-                        <p class="card-title" data-i18n="playTitle">Currently playing</p>
-                        <p class="card-caption now-playing-status" id="now-playing-status" aria-live="polite" data-i18n="notPlaying">Not playing right now</p>
-                        <p class="game-owner-note" data-i18n="gameStatusOwner">Game status is managed by the site owner.</p>
+                        <p class="card-title daily-note-content" id="daily-note-content" aria-live="polite">Loading note...</p>
+                        <p class="card-caption" data-i18n="greetingHint">A note maintained by the site owner.</p>
                     </div>
                 </div>
             </article>
@@ -122,122 +93,44 @@
                     </p>
                 </article>
 
-                <article class="status-card weather-card">
-                    <div class="file-label">
+                <article class="status-card player-profile-card">
+                    <div class="file-label player-card-label">
                         <svg aria-hidden="true" viewBox="0 0 20 20">
-                            <circle cx="10" cy="10" r="3"></circle>
-                            <path d="M10 2v2m0 12v2M2 10h2m12 0h2M4.3 4.3l1.4 1.4m8.6 8.6 1.4 1.4m0-11.4-1.4 1.4m-8.6 8.6-1.4 1.4"></path>
+                            <path d="M3.5 4.5h13v11h-13zM6 8l2 2-2 2M10.5 12h3"></path>
                         </svg>
-                        <span>weather.json</span>
+                        <span>byte.exe</span>
+                        <span class="player-live-label"><span class="player-live-dot" aria-hidden="true"></span>ONLINE</span>
                     </div>
-                    <p class="status-value" id="weather-temperature">--°C</p>
-                    <p class="status-caption" id="weather-condition" aria-live="polite" data-i18n="weatherLoading">Loading forecast…</p>
-                    <p class="weather-wind"><span data-i18n="windLabel">Wind</span>: <span id="weather-wind">--</span></p>
-                    <p class="weather-updated"><span data-i18n="forecastTime">Forecast for</span>: <span id="weather-time">--</span></p>
-                    <p class="weather-attribution">
-                        <a class="detail-link" href="https://vinnychany.info/pohoda-u-vinnytsi-ta-vinnytskiy-oblasti/" target="_blank" rel="noopener noreferrer" data-i18n="weatherPageLink">Vinnytsia forecast</a>
-                        <span aria-hidden="true">·</span>
-                        <a class="detail-link" href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank" rel="noopener noreferrer">MET Norway</a>
-                    </p>
-                </article>
-
-                <article class="status-card">
-                    <div class="file-label">
-                        <svg aria-hidden="true" viewBox="0 0 20 20">
-                            <path d="M16 8.2c0 4.2-6 9-6 9s-6-4.8-6-9a6 6 0 1 1 12 0Z"></path>
-                            <circle cx="10" cy="8" r="2"></circle>
-                        </svg>
-                        <span>player.json</span>
+                    <div class="pet-widget">
+                        <button class="pet-stage" id="pet-stage" type="button" aria-label="Boop Byte">
+                            <span aria-hidden="true">
+                                <span class="pet-spark pet-spark--one">✦</span>
+                                <span class="pet-spark pet-spark--two">✧</span>
+                                <span class="pet-face">
+                                    <span class="pet-eye pet-eye--left"></span>
+                                    <span class="pet-eye pet-eye--right"></span>
+                                    <span class="pet-eye-caret pet-eye-caret--left"></span>
+                                    <span class="pet-eye-caret pet-eye-caret--right"></span>
+                                    <span class="pet-cheek pet-cheek--left"></span>
+                                    <span class="pet-cheek pet-cheek--right"></span>
+                                    <span class="pet-mouth"></span>
+                                </span>
+                            </span>
+                        </button>
+                        <div class="pet-info">
+                            <div class="pet-heading">
+                                <h2 data-i18n="petName">Byte</h2>
+                                <span class="pet-level" data-i18n="petLevel">LVL 1</span>
+                            </div>
+                            <p class="pet-description" data-i18n="petIntro">A tiny digital creature. Extremely important.</p>
+                            <p class="pet-reaction" id="pet-reaction" data-i18n="petInitial" aria-live="polite">Byte is guarding the snack cache.</p>
+                            <button class="pet-action" id="pet-action" type="button" data-i18n="petButton" aria-label="Boop Byte">Boop Byte</button>
+                        </div>
                     </div>
-                    <p class="status-value" data-i18n="country">Ukraine</p>
-                    <p class="status-caption" data-i18n="playerFrom">Player from</p>
                 </article>
             </div>
 
             <div class="details-grid">
-                <section class="detail-card game-library" id="game-library" aria-labelledby="games-title">
-                    <div class="file-label">
-                        <svg aria-hidden="true" viewBox="0 0 20 20">
-                            <path d="M4 3.5h12v13H4zM7 6.5h6M7 9.5h6M7 12.5h4"></path>
-                        </svg>
-                        <span>co-op.json</span>
-                    </div>
-                    <div class="game-section-heading">
-                        <h2 id="games-title" data-i18n="currentGamesHeading">Current games</h2>
-                    </div>
-                    <div class="current-games-grid" id="current-games-list" aria-live="polite"></div>
-                    <div class="game-section-heading favorites-heading">
-                        <h2 data-i18n="favoriteGamesHeading">Favorite games</h2>
-                    </div>
-                    <div class="favorites-grid" id="favorite-games-list" aria-live="polite"></div>
-                    <p class="game-library-note" id="game-library-note" role="status"></p>
-                </section>
-
-                <section class="detail-card listening-panel" id="listening-history" aria-labelledby="listening-title">
-                    <div class="file-label">
-                        <svg aria-hidden="true" viewBox="0 0 20 20">
-                            <path d="M8 14.5V4.8l8-1.6v9.3M8 7l8-1.6"></path>
-                            <ellipse cx="5.5" cy="14.8" rx="2.5" ry="1.7"></ellipse>
-                            <ellipse cx="13.5" cy="12.8" rx="2.5" ry="1.7"></ellipse>
-                        </svg>
-                        <a class="file-link" href="listening-room.md">listening-room.md</a>
-                    </div>
-                    <div class="listening-heading">
-                        <div>
-                            <h2 id="listening-title" data-i18n="recentTracksHeading">Recent listens</h2>
-                            <p class="spotify-current-status" id="spotify-current-status" aria-live="polite" data-i18n="spotifyCurrentIdle">Nothing is playing right now</p>
-                        </div>
-                        <div class="spotify-panel-actions">
-                            <button class="spotify-button" id="spotify-connect-panel" type="button" data-i18n="spotifyConnect">Connect Spotify</button>
-                            <button class="spotify-button spotify-secondary-button" id="spotify-refresh" type="button" data-i18n="spotifyRefresh">Refresh</button>
-                        </div>
-                    </div>
-                    <ol class="spotify-recent-list" id="spotify-recent-list" aria-live="polite"></ol>
-                    <p class="spotify-message" id="spotify-message" role="status" data-i18n="spotifyMessageIdle">Connect Spotify to load your recent tracks.</p>
-                    <details class="spotify-settings" id="spotify-settings">
-                        <summary data-i18n="spotifySetupHeading">Spotify setup</summary>
-                        <p class="spotify-setup-copy" data-i18n="spotifySetupIntro">Create a Spotify developer app, add this exact redirect URI, then paste its Client ID here.</p>
-                        <label for="spotify-client-id" data-i18n="spotifyClientLabel">Spotify Client ID</label>
-                        <div class="spotify-client-form">
-                            <input id="spotify-client-id" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="Client ID">
-                            <button class="spotify-button" id="spotify-save-client-id" type="button" data-i18n="spotifySaveClientId">Save Client ID</button>
-                        </div>
-                        <div class="spotify-redirect-row">
-                            <span data-i18n="spotifyRedirectLabel">Redirect URI</span>
-                            <code id="spotify-redirect-uri"></code>
-                        </div>
-                        <p class="spotify-setup-copy" data-i18n="spotifyRedirectHelp">Register the URI above in your Spotify app settings. The tracker uses PKCE and never asks for a client secret.</p>
-                    </details>
-                    <button class="spotify-disconnect" id="spotify-disconnect" type="button" data-i18n="spotifyDisconnect" hidden>Disconnect Spotify</button>
-                </section>
-
-                <section class="detail-card" aria-labelledby="interests-title">
-                    <div class="file-label">
-                        <svg aria-hidden="true" viewBox="0 0 20 20">
-                            <path d="M4 5h12M4 10h8M4 15h10"></path>
-                            <circle cx="2.5" cy="5" r=".5"></circle>
-                            <circle cx="2.5" cy="10" r=".5"></circle>
-                            <circle cx="2.5" cy="15" r=".5"></circle>
-                        </svg>
-                        <span>interests.md</span>
-                    </div>
-                    <h2 id="interests-title" data-i18n="interestsHeading">What I'm into</h2>
-                    <div class="detail-list">
-                        <article class="detail-item" id="videos">
-                            <p class="detail-title" data-i18n="gamesInterest">Co-op gaming</p>
-                            <p data-i18n="gamesCaption">Multiplayer is better together.</p>
-                        </article>
-                        <article class="detail-item">
-                            <p class="detail-title"><a class="detail-link" href="listening-room.md" data-i18n="musicInterest">Listening room</a></p>
-                            <p data-i18n="musicInterestCaption">Songs for every kind of mood.</p>
-                        </article>
-                        <article class="detail-item">
-                            <p class="detail-title" data-i18n="videosInterest">Videos</p>
-                            <p data-i18n="videosCaption">Something fun to watch.</p>
-                        </article>
-                    </div>
-                </section>
-
                 <section class="detail-card projects-card" id="projects" aria-labelledby="projects-title">
                     <div class="file-label">
                         <svg aria-hidden="true" viewBox="0 0 20 20">
@@ -245,17 +138,23 @@
                         </svg>
                         <span>projects</span>
                     </div>
-                    <h2 id="projects-title" data-i18n="projectsHeading">Projects</h2>
+                    <h2 id="projects-title" data-i18n="projectsHeading">Recent VS Code projects</h2>
                     <div class="projects-grid">
                         <article class="project-item">
-                            <h3 data-i18n="projectWebsiteTitle">Personal website</h3>
-                            <p data-i18n="projectWebsiteDescription">A small home for my profile, games, and listening activity.</p>
-                            <a class="detail-link" href="#about-title" data-i18n="projectWebsiteLink">Back to the profile</a>
+                            <div class="project-title-row">
+                                <h3 data-i18n="biographyTitle">Biography website</h3>
+                                <span class="project-status" data-i18n="inProgress">In progress</span>
+                            </div>
+                            <p data-i18n="biographyDescription">A personal biography site is taking shape.</p>
+                            <span class="project-note" data-i18n="yellowNote">Currently developing</span>
                         </article>
                         <article class="project-item">
-                            <h3 data-i18n="projectBiomeTitle">Biome configuration</h3>
-                            <p data-i18n="projectBiomeDescription">Formatting and lint settings used by this website.</p>
-                            <a class="detail-link" href="biome.json">biome.json</a>
+                            <div class="project-title-row">
+                                <h3 data-i18n="profileProjectTitle">Winter profile</h3>
+                                <span class="project-status project-status--active" data-i18n="activeProject">Active</span>
+                            </div>
+                            <p data-i18n="profileProjectDescription">The page you're visiting, being built in VS Code.</p>
+                            <span class="project-note" data-i18n="recentProject">Recent project</span>
                         </article>
                     </div>
                 </section>
@@ -264,141 +163,51 @@
 
         <footer class="page-footer">
             <span>v3exx1in</span>
-            <span><span data-i18n="footer">Stay curious, stay awhile</span> <span class="footer-star" aria-hidden="true">✳</span></span>
         </footer>
     </main>
+    <div class="snowfall" id="snowfall" aria-hidden="true"></div>
     <script>
         (() => {
             const translations = {
                 en: {
-                    title: "v3exx1in — my corner))",
-                    description: "Hi, I'm a player from Ukraine. I like to play with someone tho)",
+                    title: "v3exx1in — profile", description: "A gamer profile for v3exx1in.",
                     greeting: "Hey, I'm",
                     bio: "Hi, I'm a player from Ukraine. I like to play with someone tho)",
-                    avatarAlt: "Profile picture of v3exx1in",
-                    actions: "Profile actions",
-                    lightMode: "Light",
-                    darkMode: "Dark",
-                    themeLabelLight: "Switch to light mode",
-                    themeLabelDark: "Switch to dark mode",
-                    languageName: "English",
-                    languageLabel: "Switch language to Russian",
-                    collections: "Things I enjoy",
-                    spotifyNotConnected: "Listening room",
-                    spotifyConnectHint: "Connect Spotify to see what I'm listening to.",
-                    spotifyConnect: "Connect Spotify",
-                    spotifyOpenTrack: "Open in Spotify",
-                    recentTracksHeading: "Recent listens",
-                    spotifyCurrentIdle: "Nothing is playing right now",
-                    spotifyRefresh: "Refresh",
-                    spotifyMessageIdle: "Connect Spotify to load your recent tracks.",
-                    spotifySetupHeading: "Spotify setup",
-                    spotifySetupIntro: "Create a Spotify developer app, add this exact redirect URI, then paste its Client ID here.",
-                    spotifyClientLabel: "Spotify Client ID",
-                    spotifySaveClientId: "Save Client ID",
-                    spotifyRedirectLabel: "Redirect URI",
-                    spotifyRedirectHelp: "Register the URI above in your Spotify app settings. The tracker uses PKCE and never asks for a client secret.",
-                    spotifyDisconnect: "Disconnect Spotify",
-                    playTitle: "Currently playing",
-                    playCaption: "Games, videos, and things to come back to.",
-                    notPlaying: "Not playing right now",
-                    playingNow: "Playing",
-                    gameStatusOwner: "Game status is managed by the site owner.",
-                    gameLibraryError: "Couldn't load the game list. Check that the site server is running.",
-                    currentGamesHeading: "Current games",
-                    favoriteGamesHeading: "Favorite games",
-                    weatherLoading: "Loading forecast…",
-                    weatherUnavailable: "Forecast unavailable · run server.py",
-                    windLabel: "Wind",
-                    windUnit: "m/s",
-                    forecastTime: "Forecast for",
-                    weatherPageLink: "Vinnytsia forecast",
-                    footer: "Stay curious, stay awhile",
-                    moreAbout: "More about me",
-                    scrollDown: "Scroll down",
-                    localTime: "Local time",
-                    country: "Ukraine",
-                    playerFrom: "Player from",
-                    coopValue: "Co-op > solo",
-                    coopCaption: "Better with company",
-                    interestsHeading: "What I'm into",
-                    gamesInterest: "Co-op gaming",
-                    gamesCaption: "Multiplayer is better together.",
-                    musicInterest: "Listening room",
-                    musicInterestCaption: "Songs for every kind of mood.",
-                    videosInterest: "Videos",
-                    videosCaption: "Something fun to watch.",
-                    projectsHeading: "Projects",
-                    projectWebsiteTitle: "Personal website",
-                    projectWebsiteDescription: "A small home for my profile, games, and listening activity.",
-                    projectWebsiteLink: "Back to the profile",
-                    projectBiomeTitle: "Biome configuration",
-                    projectBiomeDescription: "Formatting and lint settings used by this website."
+                    avatarAlt: "Profile picture of v3exx1in", actions: "Profile actions",
+                    lightMode: "Light", darkMode: "Dark", themeLabelLight: "Switch to light mode",
+                    themeLabelDark: "Switch to dark mode", languageName: "English",
+                    languageLabel: "Switch language to Russian", collections: "Things I enjoy",
+                    messageFile: "daily-note.txt", greetingHint: "A note maintained by the site owner.",
+                    moreAbout: "More about me", scrollDown: "Scroll down", localTime: "Local time",
+                    petName: "Byte", petLevel: "LVL 1",
+                    petIntro: "A tiny digital creature. Extremely important.",
+                    petInitial: "Byte is guarding the snack cache.",
+                    petButton: "Boop Byte",
+                    projectsHeading: "Recent VS Code projects", biographyTitle: "Biography website",
+                    biographyDescription: "A personal biography site is taking shape.", inProgress: "In progress",
+                    yellowNote: "Currently developing", profileProjectTitle: "Winter profile",
+                    profileProjectDescription: "The page you're visiting, being built in VS Code.",
+                    activeProject: "Active", recentProject: "Recent project",
                 },
                 ru: {
-                    title: "v3exx1in — мой уголок))",
-                    description: "Привет, я игрок из Украины. Мне нравится играть с кем-нибудь :)",
+                    title: "v3exx1in — профиль", description: "Игровой профиль v3exx1in.",
                     greeting: "Привет, я",
-                    bio: "Привет, я игрок из Украины. Мне нравится играть с кем-нибудь :)",
-                    avatarAlt: "Аватар v3exx1in",
-                    actions: "Ссылки и настройки профиля",
-                    lightMode: "Светлая",
-                    darkMode: "Тёмная",
-                    themeLabelLight: "Включить светлую тему",
-                    themeLabelDark: "Включить тёмную тему",
-                    languageName: "Русский",
-                    languageLabel: "Переключить язык на английский",
-                    collections: "Что мне нравится",
-                    spotifyNotConnected: "Музыкальная комната",
-                    spotifyConnectHint: "Подключи Spotify, чтобы показать, что я слушаю.",
-                    spotifyConnect: "Подключить Spotify",
-                    spotifyOpenTrack: "Открыть в Spotify",
-                    recentTracksHeading: "Недавно прослушано",
-                    spotifyCurrentIdle: "Сейчас ничего не играет",
-                    spotifyRefresh: "Обновить",
-                    spotifyMessageIdle: "Подключи Spotify, чтобы загрузить недавние треки.",
-                    spotifySetupHeading: "Настройка Spotify",
-                    spotifySetupIntro: "Создай приложение Spotify для разработчиков, добавь этот redirect URI и вставь сюда Client ID.",
-                    spotifyClientLabel: "Client ID Spotify",
-                    spotifySaveClientId: "Сохранить Client ID",
-                    spotifyRedirectLabel: "Redirect URI",
-                    spotifyRedirectHelp: "Добавь URI выше в настройках приложения Spotify. Трекер использует PKCE и не запрашивает client secret.",
-                    spotifyDisconnect: "Отключить Spotify",
-                    playTitle: "Сейчас играю",
-                    playCaption: "Игры, видео и то, к чему хочется вернуться.",
-                    notPlaying: "Сейчас не играю",
-                    playingNow: "Играю",
-                    gameStatusOwner: "Статус игры меняет владелец сайта.",
-                    gameLibraryError: "Не удалось загрузить список игр. Проверьте, запущен ли сервер сайта.",
-                    currentGamesHeading: "Сейчас в игре",
-                    favoriteGamesHeading: "Любимые игры",
-                    weatherLoading: "Загружаем прогноз…",
-                    weatherUnavailable: "Прогноз недоступен · запустите server.py",
-                    windLabel: "Ветер",
-                    windUnit: "м/с",
-                    forecastTime: "Прогноз на",
-                    weatherPageLink: "Прогноз для Винницы",
-                    footer: "Оставайся любопытным, задержись ещё",
-                    moreAbout: "Ещё немного обо мне",
-                    scrollDown: "Листай вниз",
-                    localTime: "Местное время",
-                    country: "Украина",
-                    playerFrom: "Игрок из",
-                    coopValue: "Кооператив > соло",
-                    coopCaption: "Вместе веселее",
-                    interestsHeading: "Чем увлекаюсь",
-                    gamesInterest: "Кооперативные игры",
-                    gamesCaption: "Вместе играть интереснее.",
-                    musicInterest: "Музыкальная комната",
-                    musicInterestCaption: "Песни под любое настроение.",
-                    videosInterest: "Видео",
-                    videosCaption: "Что-нибудь интересное посмотреть.",
-                    projectsHeading: "Проекты",
-                    projectWebsiteTitle: "Личный сайт",
-                    projectWebsiteDescription: "Небольшая страница с профилем, играми и музыкой.",
-                    projectWebsiteLink: "К профилю",
-                    projectBiomeTitle: "Конфигурация Biome",
-                    projectBiomeDescription: "Настройки форматирования и проверки этого сайта."
+                    bio: "Я игрок из Украины. Люблю играть с кем-нибудь)",
+                    avatarAlt: "Аватар v3exx1in", actions: "Ссылки и настройки профиля",
+                    lightMode: "Светлая", darkMode: "Тёмная", themeLabelLight: "Включить светлую тему",
+                    themeLabelDark: "Включить тёмную тему", languageName: "Русский",
+                    languageLabel: "Переключить язык на английский", collections: "Что мне нравится",
+                    messageFile: "записка.txt", greetingHint: "Записку обновляет владелец сайта.",
+                    moreAbout: "Ещё немного обо мне", scrollDown: "Листай вниз", localTime: "Местное время",
+                    petName: "Byte", petLevel: "УР. 1",
+                    petIntro: "Маленький цифровой питомец. Очень важный.",
+                    petInitial: "Byte охраняет запас вкусняшек.",
+                    petButton: "Тыкнуть Byte",
+                    projectsHeading: "Недавние проекты в VS Code", biographyTitle: "Сайт-биография",
+                    biographyDescription: "Личный сайт-биография постепенно создаётся.", inProgress: "В разработке",
+                    yellowNote: "Сейчас создаётся", profileProjectTitle: "Зимний профиль",
+                    profileProjectDescription: "Эта страница — проект, который делается в VS Code.",
+                    activeProject: "Активный", recentProject: "Недавний проект",
                 }
             };
             const themeToggle = document.querySelector("#theme-toggle");
@@ -407,13 +216,49 @@
             const languageToggle = document.querySelector("#language-toggle");
             const languageLabel = document.querySelector("#language-label");
             const description = document.querySelector('meta[name="description"]');
-            const nowPlayingStatus = document.querySelector("#now-playing-status");
-            const gameLibraryNote = document.querySelector("#game-library-note");
-            const currentGamesList = document.querySelector("#current-games-list");
-            const favoriteGamesList = document.querySelector("#favorite-games-list");
+            const petReaction = document.querySelector("#pet-reaction");
+            const petStage = document.querySelector("#pet-stage");
+            const petAction = document.querySelector("#pet-action");
+            const petFace = document.querySelector(".pet-face");
+            const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+            const petResponses = {
+                en: ["mrr~", "purr", "nya~", "yum~"],
+                ru: ["mrr~", "purr", "nya~", "yum~"]
+            };
+            const petAnimations = [
+                [
+                    { transform: "translateY(0) scaleX(1) scaleY(1)" },
+                    { transform: "translateY(1px) scaleX(1.2) scaleY(0.86)", offset: 0.3 },
+                    { transform: "translateY(-3px) scaleX(0.94) scaleY(1.12)", offset: 0.58 },
+                    { transform: "translateY(0) scaleX(1.04) scaleY(0.98)", offset: 0.8 },
+                    { transform: "translateY(0) scaleX(1) scaleY(1)" }
+                ],
+                [
+                    { transform: "translateY(0) scale(1) rotate(0deg)" },
+                    { transform: "translateY(-13px) scale(1.12) rotate(-8deg)", offset: 0.32 },
+                    { transform: "translateY(1px) scale(0.94) rotate(7deg)", offset: 0.58 },
+                    { transform: "translateY(-4px) scale(1.03) rotate(-3deg)", offset: 0.78 },
+                    { transform: "translateY(0) scale(1) rotate(0deg)" }
+                ],
+                [
+                    { transform: "translateY(0) rotate(0deg)" },
+                    { transform: "translateY(-2px) rotate(-12deg)", offset: 0.25 },
+                    { transform: "translateY(0) rotate(12deg)", offset: 0.5 },
+                    { transform: "translateY(-2px) rotate(-8deg)", offset: 0.75 },
+                    { transform: "translateY(0) rotate(0deg)" }
+                ],
+                [
+                    { transform: "translateY(0) scale(1) rotate(0deg)" },
+                    { transform: "translateY(-7px) scale(1.08) rotate(5deg)", offset: 0.3 },
+                    { transform: "translateY(0) scale(0.96) rotate(-5deg)", offset: 0.6 },
+                    { transform: "translateY(-2px) scale(1.03) rotate(2deg)", offset: 0.82 },
+                    { transform: "translateY(0) scale(1) rotate(0deg)" }
+                ]
+            ];
             let language = "en";
-            let nowPlayingTitle = "";
-            let gameLibraryFailed = false;
+            let petResponseIndex = -1;
+            let petAnimationIndex = -1;
+            let petHappyTimer = 0;
 
             function updateThemeLabel() {
                 const isLight = document.body.dataset.theme === "light";
@@ -440,159 +285,13 @@
                 languageLabel.textContent = text.languageName;
                 languageToggle.setAttribute("aria-label", text.languageLabel);
                 languageToggle.setAttribute("aria-pressed", String(language === "ru"));
-                if (gameLibraryFailed) {
-                    gameLibraryNote.textContent = text.gameLibraryError;
+                petStage.setAttribute("aria-label", text.petButton);
+                petAction.setAttribute("aria-label", text.petButton);
+                if (petResponseIndex >= 0) {
+                    petReaction.textContent = petResponses[language][petResponseIndex];
                 }
-                updateNowPlayingStatus();
                 updateThemeLabel();
                 updateClock();
-                updateWeather();
-                document.dispatchEvent(new CustomEvent("profilelanguagechange", { detail: language }));
-            }
-
-            function updateNowPlayingStatus() {
-                const text = translations[language];
-                nowPlayingStatus.textContent = nowPlayingTitle
-                    ? `${text.playingNow}: ${nowPlayingTitle}`
-                    : text.notPlaying;
-            }
-
-            function createGameCard(game, isCurrent) {
-                const card = document.createElement("article");
-                card.className = isCurrent ? "current-game-card" : "favorite-game-card";
-
-                const artwork = document.createElement("div");
-                artwork.className = `game-art game-art--${game.art}`;
-                artwork.setAttribute("aria-hidden", "true");
-
-                const mark = document.createElement("span");
-                mark.className = "game-art-mark";
-                mark.textContent = game.mark;
-                artwork.append(mark);
-
-                if (game.image) {
-                    const image = document.createElement("img");
-                    image.className = "game-art-image";
-                    image.src = game.image;
-                    image.alt = "";
-                    image.loading = "lazy";
-                    image.decoding = "async";
-                    image.addEventListener("error", () => image.remove(), { once: true });
-                    artwork.append(image);
-                }
-
-                const title = document.createElement(isCurrent ? "strong" : "p");
-                title.className = isCurrent ? "current-game-title" : "favorite-game-title";
-                title.textContent = game.title;
-                card.append(artwork, title);
-                return card;
-            }
-
-            function isGameList(value) {
-                return Array.isArray(value) && value.every((game) =>
-                    game
-                    && typeof game.id === "string"
-                    && typeof game.title === "string"
-                    && typeof game.art === "string"
-                    && /^[a-z0-9-]+$/.test(game.art)
-                    && typeof game.mark === "string"
-                    && (game.image === undefined || (
-                        typeof game.image === "string"
-                        && /^images\/[a-z0-9-]+\.png$/.test(game.image)
-                    ))
-                );
-            }
-
-            async function loadGameLibrary() {
-                try {
-                    const response = await fetch("co-op.json");
-                    if (!response.ok) {
-                        throw new Error(`Game list request returned ${response.status}.`);
-                    }
-
-                    const data = await response.json();
-                    if (!data || !isGameList(data.current) || !isGameList(data.favorites)) {
-                        throw new TypeError("The game list has an invalid format.");
-                    }
-
-                    const games = [...data.current, ...data.favorites];
-                    if (data.nowPlaying !== null && (
-                        typeof data.nowPlaying !== "string"
-                        || !games.some((game) => game.id === data.nowPlaying)
-                    )) {
-                        throw new TypeError("The selected game is not in the game list.");
-                    }
-
-                    const playingGame = games.find((game) => game.id === data.nowPlaying);
-                    nowPlayingTitle = playingGame ? playingGame.title : "";
-                    data.current.forEach((game) => currentGamesList.append(createGameCard(game, true)));
-                    data.favorites.forEach((game) => favoriteGamesList.append(createGameCard(game, false)));
-
-                    gameLibraryFailed = false;
-                    updateNowPlayingStatus();
-                } catch (error) {
-                    console.error("Could not load co-op.json.", error);
-                    gameLibraryFailed = true;
-                    gameLibraryNote.textContent = translations[language].gameLibraryError;
-                }
-            }
-
-            async function updateWeather() {
-                const temperature = document.querySelector("#weather-temperature");
-                const condition = document.querySelector("#weather-condition");
-                const wind = document.querySelector("#weather-wind");
-                const time = document.querySelector("#weather-time");
-
-                try {
-                    const response = await fetch("/api/weather", { cache: "no-store" });
-                    if (!response.ok) {
-                        throw new Error(`Weather request returned ${response.status}.`);
-                    }
-
-                    const forecast = await response.json();
-                    if (typeof forecast.temperature !== "number" || typeof forecast.symbol !== "string") {
-                        throw new TypeError("The weather response has an invalid format.");
-                    }
-
-                    const conditionNames = {
-                        clearsky: { en: "Clear sky", ru: "Ясно" },
-                        fair: { en: "Fair", ru: "Малооблачно" },
-                        partlycloudy: { en: "Partly cloudy", ru: "Переменная облачность" },
-                        cloudy: { en: "Cloudy", ru: "Облачно" },
-                        fog: { en: "Fog", ru: "Туман" },
-                        lightrain: { en: "Light rain", ru: "Небольшой дождь" },
-                        rain: { en: "Rain", ru: "Дождь" },
-                        heavyrain: { en: "Heavy rain", ru: "Сильный дождь" },
-                        lightsnow: { en: "Light snow", ru: "Небольшой снег" },
-                        snow: { en: "Snow", ru: "Снег" },
-                        heavysnow: { en: "Heavy snow", ru: "Сильный снег" },
-                        sleet: { en: "Sleet", ru: "Мокрый снег" },
-                        thunderstorm: { en: "Thunderstorm", ru: "Гроза" }
-                    };
-                    const symbol = forecast.symbol.replace(/_(day|night|polartwilight)$/, "");
-                    const name = conditionNames[symbol];
-                    const updatedAt = new Date(forecast.time);
-                    if (Number.isNaN(updatedAt.getTime())) {
-                        throw new TypeError("The weather response has an invalid forecast time.");
-                    }
-
-                    temperature.textContent = `${Math.round(forecast.temperature)}°C`;
-                    condition.textContent = name ? name[language] : symbol.replace(/_/g, " ");
-                    wind.textContent = typeof forecast.windSpeed === "number"
-                        ? `${forecast.windSpeed.toFixed(1)} ${translations[language].windUnit}`
-                        : "—";
-                    time.textContent = new Intl.DateTimeFormat(language === "ru" ? "ru-RU" : "en-GB", {
-                        dateStyle: "medium",
-                        timeStyle: "short",
-                        timeZone: "Europe/Kyiv"
-                    }).format(updatedAt);
-                } catch (error) {
-                    console.error("Could not load the Vinnytsia forecast.", error);
-                    temperature.textContent = "—";
-                    condition.textContent = translations[language].weatherUnavailable;
-                    wind.textContent = "—";
-                    time.textContent = "—";
-                }
             }
 
             function updateClock() {
@@ -613,7 +312,7 @@
             themeToggle.addEventListener("click", () => {
                 const isLight = document.body.dataset.theme !== "light";
                 document.body.dataset.theme = isLight ? "light" : "dark";
-                document.querySelector('meta[name="theme-color"]').setAttribute("content", isLight ? "#f1f5f2" : "#0b0c0e");
+                document.querySelector('meta[name="theme-color"]').setAttribute("content", isLight ? "#fff7f4" : "#16090b");
                 updateThemeLabel();
             });
 
@@ -621,14 +320,73 @@
                 setLanguage(language === "en" ? "ru" : "en");
             });
 
+            function boopByte() {
+                petResponseIndex = Math.floor(Math.random() * petResponses[language].length);
+                petReaction.textContent = petResponses[language][petResponseIndex];
+                petFace.classList.add("is-petted");
+                window.clearTimeout(petHappyTimer);
+                petHappyTimer = window.setTimeout(() => {
+                    petFace.classList.remove("is-petted");
+                }, 850);
+                if (!reducedMotion.matches && typeof petFace.animate === "function") {
+                    petAnimationIndex = (petAnimationIndex + 1) % petAnimations.length;
+                    petFace.animate(petAnimations[petAnimationIndex], {
+                        duration: 700,
+                        easing: "cubic-bezier(0.22, 1, 0.36, 1)"
+                    });
+                }
+            }
+
+            petStage.addEventListener("click", boopByte);
+            petAction.addEventListener("click", boopByte);
+
             updateClock();
             window.setInterval(updateClock, 1000);
-            loadGameLibrary();
-            updateWeather();
-            window.setInterval(updateWeather, 3 * 60 * 60 * 1000);
+            setLanguage(language);
         })();
     </script>
-    <script src="spotify.js"></script>
+    <script>
+        (() => {
+            const note = document.querySelector("#daily-note-content");
+            const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+            const noteMessages = {
+                en: { empty: "No note yet.", error: "Could not load the daily note." },
+                ru: { empty: "Записка пока пуста.", error: "Не удалось загрузить записку." }
+            };
+
+            async function loadDailyNote() {
+                try {
+                    const response = await fetch("daily-note.txt", { cache: "no-cache" });
+                    if (!response.ok) {
+                        throw new Error(`Daily note request returned ${response.status}.`);
+                    }
+
+                    const content = (await response.text()).trim();
+                    const messages = noteMessages[document.documentElement.lang] || noteMessages.en;
+                    note.textContent = content || messages.empty;
+                } catch (error) {
+                    console.error("Could not load daily-note.txt.", error);
+                    const messages = noteMessages[document.documentElement.lang] || noteMessages.en;
+                    note.textContent = messages.error;
+                }
+            }
+
+            loadDailyNote();
+
+            if (!reducedMotion.matches) {
+                const snow = document.querySelector("#snowfall");
+                for (let index = 0; index < 44; index += 1) {
+                    const flake = document.createElement("i");
+                    flake.style.setProperty("--snow-x", `${Math.random() * 100}%`);
+                    flake.style.setProperty("--snow-size", `${2 + Math.random() * 4}px`);
+                    flake.style.setProperty("--snow-duration", `${8 + Math.random() * 12}s`);
+                    flake.style.setProperty("--snow-delay", `${-Math.random() * 20}s`);
+                    flake.style.setProperty("--snow-drift", `${-55 + Math.random() * 110}px`);
+                    snow.append(flake);
+                }
+            }
+        })();
+    </script>
     <script>
         (() => {
             const targets = document.querySelectorAll(".more-section .status-card, .details-grid > .detail-card");
@@ -646,7 +404,7 @@
                         currentObserver.unobserve(entry.target);
                     }
                 });
-            }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+            }, { threshold: 0.05, rootMargin: "0px 0px -24px 0px" });
 
             targets.forEach((target, index) => {
                 target.classList.add("reveal-on-scroll");
