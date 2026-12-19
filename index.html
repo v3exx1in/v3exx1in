@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#16090b">
-    <meta name="description" content="A gamer profile for v3exx1in.">
+    <meta name="theme-color" content="#091521">
+    <meta name="description" content="v3exx1in bio?">
     <title>v3exx1in — profile</title>
     <link rel="icon" type="image/jpeg" href="images/santa-cat.jpg">
     <link rel="stylesheet" href="style.css?v=4">
@@ -21,11 +21,11 @@
             </div>
 
             <div class="identity">
-                <img class="avatar" src="images/profile-picture.jpg" alt="Profile picture of v3exx1in" width="132" height="132">
+                <img class="avatar" src="images/second-profile-picture.jpg" alt="Profile picture of v3exx1in" width="132" height="132">
                 <h1 id="about-title"><span data-i18n="greeting">Hey, I'm</span> <span class="handle">v3exx1in</span><img class="brand-mark" src="images/profile-picture.jpg" alt="" width="34" height="34"></h1>
             </div>
 
-            <p class="bio" data-i18n="bio">Hi, I'm a player from Ukraine. I like to play with someone tho)</p>
+            <p class="bio" data-i18n="bio">zdarova, im a player from Ukraine</p>
 
             <nav class="profile-links" aria-label="Profile actions">
                 <a class="profile-link" href="https://discord.com/users/922854598086107178" target="_blank" rel="noopener noreferrer" aria-label="Discord">
@@ -58,7 +58,7 @@
                 </div>
                 <div class="card-content">
                     <div class="artwork greeting-art" aria-hidden="true">
-                        <span>✦</span>
+                        <span>❄</span>
                     </div>
                     <div class="card-copy">
                         <p class="card-title daily-note-content" id="daily-note-content" aria-live="polite">Loading note...</p>
@@ -170,9 +170,9 @@
         (() => {
             const translations = {
                 en: {
-                    title: "v3exx1in — profile", description: "A gamer profile for v3exx1in.",
-                    greeting: "Hey, I'm",
-                    bio: "hi, im a player from Ukraine",
+                    title: "v3exx1in biography", description: "v3exx1in bio?",
+                    greeting: "hi, im",
+                    bio: "zdarova, im a player from Ukraine",
                     avatarAlt: "Profile picture of v3exx1in", actions: "Profile actions",
                     lightMode: "Light", darkMode: "Dark", themeLabelLight: "Switch to light mode",
                     themeLabelDark: "Switch to dark mode", languageName: "English",
@@ -190,8 +190,8 @@
                     activeProject: "Active", recentProject: "Recent project",
                 },
                 ru: {
-                    title: "v3exx1in — профиль", description: "Игровой профиль v3exx1in.",
-                    greeting: "Привет, я",
+                    title: "v3exx1in biography", description: "биография v3exx1in?",
+                    greeting: "хай, я",
                     bio: "привет, я игрок из Украины",
                     avatarAlt: "Аватар v3exx1in", actions: "Ссылки и настройки профиля",
                     lightMode: "Светлая", darkMode: "Тёмная", themeLabelLight: "Включить светлую тему",
@@ -200,7 +200,7 @@
                     messageFile: "записка.txt", greetingHint: "Записку обновляет владелец сайта.",
                     moreAbout: "Ещё немного обо мне", scrollDown: "Листай вниз", localTime: "Местное время",
                     petName: "Byte", petLevel: "УР. 1",
-                    petIntro: "Маленький цифровой питомец. Очень важный.",
+                    petIntro: "питомец в цифровом мире. очень важный.",
                     petInitial: "Byte охраняет запас вкусняшек.",
                     petButton: "Тыкнуть Byte",
                     projectsHeading: "Недавние проекты в VS Code", biographyTitle: "Сайт-биография",
@@ -222,8 +222,8 @@
             const petFace = document.querySelector(".pet-face");
             const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
             const petResponses = {
-                en: ["mrr~", "purr", "nya~", "yum~"],
-                ru: ["mrr~", "purr", "nya~", "yum~"]
+                en: ["~mrr", "~purr", "~nya", "~yum"],
+                ru: ["~mrr", "~purr", "~nya", "~yum"]
             };
             const petAnimations = [
                 [
@@ -312,7 +312,7 @@
             themeToggle.addEventListener("click", () => {
                 const isLight = document.body.dataset.theme !== "light";
                 document.body.dataset.theme = isLight ? "light" : "dark";
-                document.querySelector('meta[name="theme-color"]').setAttribute("content", isLight ? "#fff7f4" : "#16090b");
+                document.querySelector('meta[name="theme-color"]').setAttribute("content", isLight ? "#edf7fc" : "#091521");
                 updateThemeLabel();
             });
 
@@ -375,7 +375,7 @@
 
             if (!reducedMotion.matches) {
                 const snow = document.querySelector("#snowfall");
-                for (let index = 0; index < 44; index += 1) {
+                for (let index = 0; index < 64; index += 1) {
                     const flake = document.createElement("i");
                     flake.style.setProperty("--snow-x", `${Math.random() * 100}%`);
                     flake.style.setProperty("--snow-size", `${2 + Math.random() * 4}px`);
