@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="theme-color" content="#091521">
     <meta name="description" content="v3exx1in bio?">
-    <title>v3exx1in — profile</title>
+    <title>v3exx1in bio?</title>
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="stylesheet" href="style.css?v=4">
 </head>
@@ -21,7 +21,7 @@
             </div>
 
             <div class="identity">
-                <img class="avatar" src="images/profile-picture.jpg" alt="Profile picture of v3exx1in" width="132" height="132">
+                <img class="avatar" src="images/second-profile-picture.jpg" alt="Profile picture of v3exx1in" width="132" height="132">
                 <h1 id="about-title"><span data-i18n="greeting">Hey, I'm</span> <span class="handle">v3exx1in</span><img class="brand-mark" src="images/profile-picture.jpg" alt="" width="34" height="34"></h1>
             </div>
 
@@ -220,6 +220,9 @@
             const petStage = document.querySelector("#pet-stage");
             const petAction = document.querySelector("#pet-action");
             const petFace = document.querySelector(".pet-face");
+            const petSound = new Audio("raise-a-floppa-meow.mp3");
+            petSound.preload = "auto";
+            petSound.volume = 0.75;
             const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
             const petResponses = {
                 en: ["~mrr", "~purr", "~nya", "~yum"],
@@ -323,6 +326,10 @@
             function boopByte() {
                 petResponseIndex = Math.floor(Math.random() * petResponses[language].length);
                 petReaction.textContent = petResponses[language][petResponseIndex];
+                petSound.currentTime = 0;
+                petSound.play().catch((error) => {
+                    console.warn("Could not play the Byte sound.", error);
+                });
                 petFace.classList.add("is-petted");
                 window.clearTimeout(petHappyTimer);
                 petHappyTimer = window.setTimeout(() => {
