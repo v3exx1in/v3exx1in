@@ -100,7 +100,7 @@ button:focus-visible {
     position: relative;
     width: min(856px, calc(100% - 32px));
     margin: 0 auto;
-    padding: 24px 0 150px;
+    padding: 24px 0 max(150px, 45vh);
     transition: filter 160ms ease-out;
 }
 
